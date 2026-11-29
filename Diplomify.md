@@ -42,13 +42,14 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-## Bekannte Fehler
+## Bekannte Fehler, unvollständige Umsetzungen
 
 ❗ Stand: <!-- date -->29.11.2026<!-- /date --><br><br>
 
-* Zeugnisvorlage: Block Wahlpflichtunterricht muss weg; Doppelpunkte hinter Abschnitten fehlen
 * Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden
-* Versetzungswarnungen noch nicht implementiert
+* Sprachfeststellungsprüfung noch nicht implementiert
+* teilweise unsinnige Fachspalten wegen Schülern, die nur einmal in einem Unterricht waren
+
 
 ---
 
