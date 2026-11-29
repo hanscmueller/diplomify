@@ -162,6 +162,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]
 
+Wahlsprachen: WFU = Wahlfach, im Beispiel Spanisch; es müssen das Fach „Spanisch“ und in die Spalte rechts daneben die Note eingetragen werden; Leerfelder bitte nicht entwerten.
+
 * Wahlunterricht: momentan nicht angeboten, also nichts einzutragen
 * Sprachfeststellungsprüfung: todo *[--Umsetzung noch offen--]*
 
@@ -206,7 +208,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 | :--- | :--- |
 | `NV1r` | nur für Jg. 10: „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet“ |
 | `NV2r` | nur für Jg. 10; „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
-| `N` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
+| `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
 | `NP` | für bestandene Nachprüfungen: „Versetzt in den x. Jahrgang.“ |
 | `U` | z.B. für ukrainische Schüler: „Rückt auf in den x. Jahrgang.“ |
 <br>
@@ -268,6 +270,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## Abgangszeugnisse [Klassenlehrer]
 
 * *todo*
+* [noch nicht umgesetzt] Der Gleichstellungsvermerk erscheint in Jahrgang 10 automatisch unter Bemerkungen. Das erreichte Sprachniveau lässt sich nach Absprache mit KBL per Doppelklick einfügen und anpassen.
+* [noch nicht umgesetzt] Damit auf den Abgangszeugnissen zudem keine Versetzungsbemerkung auftaucht, lässt sich der Standardtext durch Auswahl der Bemerkung `leer` im Feld Versetzungswarnung (→ Abschnitt Versetzungswarnungen) unterdrücken.
+
 
 ---
 
