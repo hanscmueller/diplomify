@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->28.11.2026<!-- /date --><br><br><br>
+Version <!-- date -->29.11.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -28,7 +28,6 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * folgt der folgenden Anleitung (Klassenlehrer / Fachlehrer)
 * macht euch zu Klassenlehrern
 * tragt Noten, Bemerkungen und AV/SV ein
-* setzt Warnungen
 * gebt Rückmeldungen, was ihr im Programm nicht findet, wo die Anleitung unklar oder fehlend ist etc.
   * das hilft mir und dem Kollegium später sicher sehr!
 
@@ -45,7 +44,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Bekannte Fehler
 
-❗ Stand: <!-- date -->28.11.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->29.11.2026<!-- /date --><br><br>
 
 * Zeugnisvorlage: Block Wahlpflichtunterricht muss weg; Doppelpunkte hinter Abschnitten fehlen
 * Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden
@@ -132,15 +131,15 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 <!-- width: 55% -->
 ![](Abbildungen/Unterricht.png)
-  * (1) „bewerten“ auf Kachel für Unterricht klicken
-  * (2) Fortschrittsbalken
-  * (3) Haken für abgeschlossene Eingabe
+  * **(1)** „bewerten“ auf Kachel für Unterricht klicken
+  * **(2)** Fortschrittsbalken
+  * **(3)** Haken für abgeschlossene Eingabe
 
 ---
 
   * ❗ **keine Anhängsel + oder - eintragen**
   > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
-  * Abschnitt Notenwarnung: Für 4-
+  * 💡 Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
   * 💡 Tab für schnellen Wechsel zum nächsten Schüler
   * 💡 Automatisches Speichern der Notentabelle.
 
@@ -163,7 +162,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]
 
 * Wahlunterricht: momentan nicht angeboten, also nichts einzutragen
-* Sprachfeststellungsprüfung: *[--Umsetzung noch offen--]*
+* Sprachfeststellungsprüfung: todo *[--Umsetzung noch offen--]*
 
 ---
 
@@ -171,7 +170,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]
 
 `Bewerten > Klasse > Zahnrad unter jeder Notenspalte`
-* Punkt 4: „Noten aus vorherigem HJ übertragen“
+  * Punkt 4: „Noten aus vorherigem HJ übertragen“
 <!-- width: 50% -->
 ![](Abbildungen/no-zahnrad.png)
 
@@ -187,32 +186,46 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Versetzungswarnungen [Klassenlehrer]
 
-* **todo, noch unklar, wohl über Floskeln**
+❗ *NEU 30.11.* fast umgesetzt
+`Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
+  * Berufsbildung *todo [wird vom Hersteller noch umbenannt]* > Button Versetzungswarnungen:
+  * Es bestehen die von KLV bekannten Abkürzungen; einfach mit + auswählen
 
+  * **Halbjahreszeugnis:** Einzutragen sind `NV1` bzw. `NV2` bei Gefährdung der Versetzung bzw. Gefährdung der Versetzung und des Verbleibes an der Schule. Sonst bleibt das Feld leer.
+  * **Gesamtzeugnis:** Einzutragen sind ebenso `NV1` bzw. `NV2` bei Nichtversetzung bzw. Nichtversetzung und Abgang von der Schule. Sonst bleibt das Feld leer.
 
 ---
 
+  * Weitere mögliche Einträge im Feld Versetzungswarnung („…“ erscheint bei Versetzung auf dem Zeugnis):
+
+<!-- font-size: 80% -->
+<!-- widths: 10% 70% -->
+<!-- width: 90% -->
+| Kürzel | Bemerkung |
+| :--- | :--- |
+| `NV1r` | nur für Jg. 10: „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet“ |
+| `NV2r` | nur für Jg. 10; „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| `N` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
+| `NP` | für bestandene Nachprüfungen: „Versetzt in den x. Jahrgang.“ |
+| `U` | z.B. für ukrainische Schüler: „Rückt auf in den x. Jahrgang.“ |
+<br>
+  * bei `NV1r` bzw. `NV2r` ist auch der Realschulabschluss in Gefahr; dies mit KBL klären
+
+---
 
 ## Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
 
-❗ Wichtig: Alles hier eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
+❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
 
 ### Eintragen von AV/SV
 
 `Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)`
-* Haken bei "Untätig der Klassenleitung zustimmen." rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
+  * Haken bei "Untätig der Klassenleitung zustimmen." rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
 
 ### Eintragen von AGs und Studienstunden
 
-* erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist
-* Soll ein Schüler wegen häufigen Fehlens den Eintrag nicht erhalten, diesen aus dem Unterricht löschen.
-
-<!-- font-size: 50% -->
-  * [händisches Eintragen: `Mein Unterricht > bewerten > Abschnitt Individuelle Vorschläge`
-<!-- font-size: 50% -->
-  * Klick auf Vorschlag > Vorschläge > entsprechende AG mit + wählen]
-<!-- font-size: 50% -->
-  * ❗ Erst die Schaltfläche „abschicken“ speichert den Vorschlag. Ohne sie sieht die Klassenleitung nichts.
+  * erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist
+  * Soll ein Schüler wegen häufigen Fehlens den Eintrag nicht erhalten, diesen in WebUntis aus dem Unterricht löschen und Meldung an MLL.
 
 ---
 
@@ -245,7 +258,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## DAZ-Schüler [Klassenlehrer]
 
-* *todo*
+`Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
+  * Bemerkung verwenden (erreichbar unter „Sonstige Bemerkungen“): … hat an den Stunden im Fach …/in den Fächern … nicht teilgenommen, sondern den Unterricht Deutsch als Zweitsprache besucht.
+  * in entsprechenden Fächern kein „n.b.“ eintragen (Feld frei lassen).
 
 ---
 
@@ -280,7 +295,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-## praktische Links
+# praktische Links
 
 [Umstieg von KLV: So arbeiten Sie in Diplomify](https://docs.diplomify.de/s/academy/doc/umstieg-von-klv-so-arbeiten-sie-in-diplomify-USYvoNaYqr)
 
