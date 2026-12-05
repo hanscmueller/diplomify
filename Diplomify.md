@@ -23,13 +23,11 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## ❗ Willkommen zur Testphase – bitte Folgendes beachten ❗ 
 <!-- /center -->
 
-
-❗  Die vorliegenden Daten werden im Januar zur Noteneingabe verwendet. Also keine Fächer, Schüler etc. löschen (falls das möglich ist). Aber:
+❗  Gerne alles ausprobieren und durchklicken
 * folgt der folgenden Anleitung (Klassenlehrer / Fachlehrer)
-* macht euch zu Klassenlehrern
 * tragt Noten, Bemerkungen und AV/SV ein
 * gebt Rückmeldungen, was ihr im Programm nicht findet, wo die Anleitung unklar oder fehlend ist etc.
-  * das hilft mir und dem Kollegium später sicher sehr!
+* das hilft mir und dem Kollegium später sicher sehr!
 
 ---
 
