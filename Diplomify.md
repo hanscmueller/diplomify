@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->29.11.2026<!-- /date --><br><br><br>
+Version <!-- date -->05.12.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -44,7 +44,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->29.11.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->05.12.2026<!-- /date --><br><br>
 
 * Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden
 * Sprachfeststellungsprüfung noch nicht implementiert
@@ -94,35 +94,53 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 ## Vorbereitung [Klassenlehrer]
-1. Eintragen der Klassenleitungen *[leider nicht per Import möglich]*
-`Klassenübersicht > Klasse auswählen > Reiter "Berechtigungen"`
-  * Klick auf das grüne + hinter Klassenlehrer\*innen
 
-<!-- width: 80% -->
-![](Abbildungen/Klassenlehrer.png)
-
----
-
-2. Setzen der Zeugnisvorlage *[leider nicht automatisiert möglich]*
+1. Setzen der Zeugnisvorlage *[leider nicht automatisiert möglich]*
 `Klassenübersicht > Klasse auswählen > Reiter "Zeugnisse"`
 <!-- width: 10% -->
 ![](Abbildungen/Zeugnisvorlage.png)
-  * Klick auf Kopf „Standard“<br><br>
+  * Klick auf Kopf `Standard`<br><br>
+  * ❗ Dies möglichst als erstes machen, sonst klappen andere Dinge möglicherweise nicht wie erwartet
+
+---
+
+2. Prüfen der Fächerliste
+`Bewerten`
+  * ggf. Unterrichte an MLL melden, die offensichtlich falsch sind
+    * z.B. eine 2. FS, bei der ein Schüler in zwei verschiedenen Kursen parallel ist – erkennbar an zwei `\` nebeneinander
+  * sonst gegebenenfalls keine Ausgabe der Note auf Zeugnis
+<br><br>
 
 3. Anzeigen der Checkliste
 `Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`
+  * Ausklappen der Aufgaben per Mausklick
   * Offensichtlich gibt es noch einiges zu tun... ;-)
 
 ---
 
-4. [nur b-Klassen] Kontrolle Musikzweig
+4. AGs, Bemerkungen etc. für **alle** Schüler einer Klasse
+`Klassenübersicht > Av/Sv | Bemerkungen`
+<!-- width: 35% -->
+![](Abbildungen/Stapelverarbeitung.png)
+  * Verwenden des Stapelsymbols neben der Schülersuche
+  ❗ nicht für Schüler des Musikzweigs, für diese → nächster Punkt
+
+---
+
+5. Zuweisung / Kontrolle Musikzweig [nur b-Klassen]
 `Klassenübersicht > Reiter "Schüler"`
-  * ersten Schüler anklicken, Kontrolle der Tags
-<!-- width: 75% -->
-![](Abbildungen/Musikprofil.png)
-  * für Musikzweig muss das linke Icon [Note x] vorhanden sein
-    * zum Setzen: Klick auf das rechte Notensymbol; Enddatum löschen
-    * zum Entfernen: Klick auf das linke Notensymbol
+
+<!-- width: 50% -->
+![](Abbildungen/Musikprofil1.png)
+  * ersten Schüler anklicken, dann Klick auf Notensymbol: Enddatum in folgendem Dialog löschen, dann gilt das Musikprofil bis auf Widerruf bis Ende Jg. 10
+
+  * nun Anzeige des Notensymbols in Tagliste ganz links: 
+<!-- width: 30% -->
+![](Abbildungen/Musikprofil2.png)
+ 
+  * zum Entfernen eines Schülers aus dem Musikprofil: Klick auf das linke Notensymbol
+
+  💡 Die so getaggten Schüler erhalten die automatische Bemerkung auf dem Zeugnis: `... hat am besonderen Bildungsangebot Musik teilgenommen.`
 
 ---
 
@@ -138,11 +156,18 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-  * ❗ **keine Anhängsel + oder - eintragen**
+  * ❗ **auf keinen Fall Anhängsel `+` oder `-` eintragen**
   > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
-  * 💡 Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
-  * 💡 Tab für schnellen Wechsel zum nächsten Schüler
-  * 💡 Automatisches Speichern der Notentabelle.
+  * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
+  * 💡 automatisches Speichern
+  * 💡 **Vormerken:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
+<br>
+  * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
+    * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
+<br>
+  * falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
+    * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
+    * im schlimmsten Fall: Note verloren
 
 ---
 
@@ -162,10 +187,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]
 
-Wahlsprachen: WFU = Wahlfach, im Beispiel Spanisch; es müssen das Fach „Spanisch“ und in die Spalte rechts daneben die Note eingetragen werden; Leerfelder bitte nicht entwerten.
-
-* Wahlunterricht: momentan nicht angeboten, also nichts einzutragen
-* Sprachfeststellungsprüfung: todo *[--Umsetzung noch offen--]*
+* **Wahlunterricht:** momentan nicht angeboten, also nichts einzutragen<br><br>
+* **Sprachfeststellungsprüfung:** Eintragung von DJA
 
 ---
 
@@ -189,17 +212,17 @@ Wahlsprachen: WFU = Wahlfach, im Beispiel Spanisch; es müssen das Fach „Spani
 
 ## Versetzungswarnungen [Klassenlehrer]
 
-❗ *NEU 30.11.* fast umgesetzt
-`Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
-  * Berufsbildung *todo [wird vom Hersteller noch umbenannt]* > Button Versetzungswarnungen:
-  * Es bestehen die von KLV bekannten Abkürzungen; einfach mit + auswählen
+* im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen [sonst erscheint Fehlermeldung auf Zeugnis]
+* ansonsten:
+`Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird vom Hersteller noch umbenannt]* > Button Versetzungswarnungen"`
+  * Auswahl der von KLV bekannten Abkürzungen: diese eintragen oder mit `+` auswählen
 
-  * **Halbjahreszeugnis:** Einzutragen sind `NV1` bzw. `NV2` bei Gefährdung der Versetzung bzw. Gefährdung der Versetzung und des Verbleibes an der Schule. Sonst bleibt das Feld leer.
-  * **Gesamtzeugnis:** Einzutragen sind ebenso `NV1` bzw. `NV2` bei Nichtversetzung bzw. Nichtversetzung und Abgang von der Schule. Sonst bleibt das Feld leer.
+  * **Halbjahreszeugnis:** Auszuwählen sind `NV1` bzw. `NV2` bei Gefährdung der Versetzung bzw. Gefährdung der Versetzung und des Verbleibes an der Schule. Standard: Kein Eintrag
+  * **Gesamtzeugnis:** Einzutragen sind ebenso `NV1` bzw. `NV2` bei Nichtversetzung bzw. Nichtversetzung und Abgang von der Schule. Standard: Kein Eintrag
 
 ---
 
-  * Weitere mögliche Einträge im Feld Versetzungswarnung („…“ erscheint bei Versetzung auf dem Zeugnis):
+  * andere spezielle Einträge:
 
 <!-- font-size: 80% -->
 <!-- widths: 10% 70% -->
@@ -243,7 +266,6 @@ Wahlsprachen: WFU = Wahlfach, im Beispiel Spanisch; es müssen das Fach „Spani
   * für Anpassungen bei Abweichungen von `C`: Regler rechts entsprechend setzen, Einschätzung des Klassenkollegiums ist über Anzahlen oberhalb des Reglers erkennbar; für `D` und `E` Text ins Feld Bemerkungen eintragen, dabei das Symbol `</>` für Wahl des Vornamens bzw. Platzhalter `/vorname` verwenden.
 
 
-
 ---
 
 ### Bemerkungen, AGs: Übernehmen von Vorschlägen
@@ -278,28 +300,51 @@ Wahlsprachen: WFU = Wahlfach, im Beispiel Spanisch; es müssen das Fach „Spani
 
 # Abschlusskontrolle [Klassenlehrer]
 
-* Checkliste prüfen (s.o.)
+* Checkliste: Einträge anklicken zum Erweitern
 `Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`<br><br>
+  * `Noten eigetragen`: Fächer mit Kollegen anklicken und prüfen, ggf. über Button oben Mitte Kollegen erinnern
+
+---
+
 * Zeugnisvorschau
   * ❗ nur möglich, wenn eine Zeugnisvorlage in der Vorbereitung gewählt wurde)
-
   * Einzelzeugnisse über `Klassenübersicht > Av/Sv | Bemerkungen > Zeugnisvorschau`
 <!-- width: 30% -->
 ![](Abbildungen/Zeugnisvorschau.png)
   * Zeugnisse der gesamten Klasse über `Klassenübersicht > Zeugnisse > Button "Alle Zeugnisse" unten rechts`
 <!-- width: 15% -->
 ![](Abbildungen/alleZeugnisse.png)
-
+❗  Inhalt und Layout der Bemerkungen kontrollieren
 
 ---
 
 # Zeugniskonferenz [Klassenlehrer]
 
 `Klassenübersicht > Klasse auswählen > Zeugniskonferenz starten > (oben rechts)`<br><br>
-  * *todo*
-
+  * ❗ gute Idee: Simulation einer Testkonferenz 
+    * Unterschied zur „echten“ Konferenz: Änderungen werden nicht abgespeichert.
+  * `Zur Klassenübersicht` (unten) beendet die Testkonferenz
 
 ---
+
+  * Zeugniskonferenz:
+    * automatische Speicherung von Änderungen während der Konferenz beim Wechsel auf den nächsten Schüler
+    * ❗ letzter Schüler muss manuell gesichert werden (sonst fand für ihn keine Konferenz statt und das Zeugnis wird nicht gedruckt!)
+    * im Formular erscheinen keine automatischen Bemerkungen wie:
+      * Musikprofil
+      * Religion-Info-Satz
+      * Bili-Bemerkung
+    * diese Bemerkungen sind aber alle ableitbar, notfalls Button `Zeugnis anzeigen`
+
+---
+
+# Abschluss
+
+* alle Änderungen nach Konferenz werden im Programm markiert
+* **Checkliste:** Druckbereitschaft geben
+
+---
+
 
 # praktische Links
 
