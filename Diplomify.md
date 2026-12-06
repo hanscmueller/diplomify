@@ -54,7 +54,13 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * Diplomify fühlt sich anders an als KLV, das fasst du die Diplomity-Dokumentation so zusammen:
 
-> 1. Es gibt keine Klassendatei mehr<br> 2. Sie arbeiten in Ihrem Unterricht, nicht in der Klasse<br> 3. Wahlpflichtkurse sind eigene Fächer<br> 4. Jede Lehrkraft trägt selbst ein<br> 5. Arbeits- und Sozialverhalten wird abgestimmt<br> 6. Bemerkungen schreibt die Klassenleitung, Fachlehrkräfte schlagen vor<br> 7. Klassenleitung ist eine Rolle für ein Halbjahr
+> 1. Es gibt keine Klassendatei mehr
+> 2. Sie arbeiten in Ihrem Unterricht, nicht in der Klasse
+> 3. Wahlpflichtkurse sind eigene Fächer
+> 4. Jede Lehrkraft trägt selbst ein
+> 5. Arbeits- und Sozialverhalten wird abgestimmt
+> 6. Bemerkungen schreibt die Klassenleitung, Fachlehrkräfte schlagen vor
+> 7. Klassenleitung ist eine Rolle für ein Halbjahr
 
 * ausführliche Erklärung dieser Punkte: [Umstieg von KLV](https://docs.diplomify.de/s/academy/doc/umstieg-von-klv-so-arbeiten-sie-in-diplomify-USYvoNaYqr)
 
