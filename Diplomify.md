@@ -104,8 +104,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 
-* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Testphase, da gibt es für alle viel zu lernen. Trotz viel Vorarbeit wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten aber mit der Zeit den erhöhten Aufwand rechtfertigen.
-* Diese Anleitung wird nur an dieser Stelle und dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden.
+* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Testphase und es gibt für alle viel zu lernen. Trotz umfangreicher Vorarbeiten wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten aber mit der Zeit den erhöhten Aufwand rechtfertigen.
+* Diese Anleitung wird nur an dieser Stelle und dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden. 💡: Man kann im grauen Menüband rechts mit Klick auf das Gliederungssymbol `Outline` eine Seitengliederung einblenden, sehr praktisch!
 * Bitte unterstützt mich und alle anderen durch Rückmeldungen jeglicher Art – per Mail, Messenger oder auch GitHub (→ Issues). Das betrifft insbesondere:
   * Eintragung einer zweiten Klassenleitung ab Jg. 9
   * fehlende Floskeln
@@ -270,7 +270,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen [sonst erscheint Fehlermeldung auf Zeugnis]
 * ansonsten:
-`Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird vom Hersteller noch umbenannt]* > Button Versetzungswarnungen"`
+`Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird von Diplomify noch umbenannt]* > Button Versetzungswarnungen"`
   * Auswahl der von KLV bekannten Abkürzungen: diese eintragen oder mit `+` auswählen
 
   * **Halbjahreszeugnis:** Auszuwählen sind `NV1` bzw. `NV2` bei Gefährdung der Versetzung bzw. Gefährdung der Versetzung und des Verbleibes an der Schule. Standard: Kein Eintrag
@@ -286,7 +286,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 | Kürzel | Bemerkung |
 | :--- | :--- |
 | `NV1r` | nur für Jg. 10: „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet“ |
-| `NV2r` | nur für Jg. 10; „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| `NV2r` | nur für Jg. 10: „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
 | `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
 | `NP` | für bestandene Nachprüfungen: „Versetzt in den x. Jahrgang.“ |
 | `U` | z.B. für ukrainische Schüler: „Rückt auf in den x. Jahrgang.“ |
