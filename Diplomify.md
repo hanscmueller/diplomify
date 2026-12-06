@@ -141,6 +141,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * sehr ausführliche Dokumentation über Schaltfläche `Hilfe` im oberen Band rechts
   * in der Dokumentation dann links oben ins Suchfeld tippen...
 <br>
+
 * weiteres folgt...
 
 ---
@@ -215,9 +216,11 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * 💡 automatisches Speichern
 * 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
 <br>
+
 * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
   * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
 <br>
+
 * falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
   * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
   * hierbei kann nur wenig passieren; im schlimmsten Fall ist Note verloren
@@ -287,7 +290,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 | `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
 | `NP` | für bestandene Nachprüfungen: „Versetzt in den x. Jahrgang.“ |
 | `U` | z.B. für ukrainische Schüler: „Rückt auf in den x. Jahrgang.“ |
+
 <br>
+
   * bei `NV1r` bzw. `NV2r` ist auch der Realschulabschluss in Gefahr; dies mit KBL klären
 
 ---
