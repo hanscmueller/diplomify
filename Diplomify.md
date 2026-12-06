@@ -18,7 +18,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 # Inhaltsverzeichnis
-<!-- toc -->
+
+<!-- toc: github -->
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [Testphase](#testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
@@ -30,7 +31,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
   - [4.1 Vorbereitung [Klassenlehrer]](#vorbereitung-klassenlehrer)
   - [4.2 Noteneingabe [Fachlehrer]](#noteneingabe-fachlehrer)
     - [4.2.1 Notensprünge](#notensprünge)
-  - [4.3 Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]](#wahlunterricht--sprachfeststellungsprüfung-fachlehrer)
+  - [4.3 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#wahlunterricht--sprachfeststellungsprüfung-nn-dja)
   - [4.4 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#epochale-fächer-nur-2-halbjahr-klassenlehrer)
   - [4.5 Eintragen der Fehltage [Klassenlehrer]](#eintragen-der-fehltage-klassenlehrer)
   - [4.6 Versetzungswarnungen [Klassenlehrer]](#versetzungswarnungen-klassenlehrer)
@@ -215,11 +216,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
 * 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
-<br>
 
 * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
   * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
-<br>
 
 * falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
   * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
@@ -241,10 +240,15 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 
-## Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]
+## Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]
 
 * **Wahlunterricht:** momentan nicht angeboten, also nichts einzutragen<br><br>
-* **Sprachfeststellungsprüfung:** Eintragung von DJA
+
+* **Sprachfeststellungsprüfung:** 
+  ❗ Eintragung nur von DJA
+  * `Mein Unterricht > Unterricht hinzufügen > Button Sprachfeststellungsprüfung`: Fach wählen; dann Button `Zur Schülerauswahl`; Auswahl Lehrer: DJA; Schüler wählen; Button `Erstellen`
+  * nun Noteneingabe über Kachel in `Mein Unterricht`
+  * ggf. Kontrolle: Fach erscheint anstelle von Französisch auf dem Zeugnis
 
 ---
 
@@ -342,8 +346,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## DAZ-Schüler [Klassenlehrer]
 
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
-  * *todo*
-  * Bemerkung verwenden (erreichbar unter „Sonstige Bemerkungen“): … hat an den Stunden im Fach …/in den Fächern … nicht teilgenommen, sondern den Unterricht Deutsch als Zweitsprache besucht.
+
+  * Bemerkung verwenden (erreichbar über „Sonstige Bemerkungen“): `… hat an den Stunden im Fach …/in den Fächern … nicht teilgenommen, sondern den Unterricht Deutsch als Zweitsprache besucht.`
   * in entsprechenden Fächern kein `n.b.` eintragen (Feld frei lassen).
 
 ---
