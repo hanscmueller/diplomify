@@ -1,9 +1,9 @@
 <!-- base-font-size: 80% -->
 <!-- numbering -->
 <!-- center -->
-<!-- font-size: 120% -->
+<!-- font-size: 140% -->
 <!-- unnumbered -->
-# Noteneintragung in Diplomify
+**Noteneintragung in Diplomify**
 <!-- /font-size -->
 <!-- font-size: 120% -->
 **–– Testphase ––**
@@ -15,11 +15,45 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 <!-- /width -->
 <!-- /center -->
 
+---
+
+# Inhaltsverzeichnis
+<!-- toc -->
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [Testphase](#testphase)
+  - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
+  - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
+  - [1.2 allgemeine Hinweise](#allgemeine-hinweise)
+- [2. erster Überblick](#erster-Überblick)
+- [3. FAQ](#faq)
+- [4. Eintragungsphase](#eintragungsphase)
+  - [4.1 Vorbereitung [Klassenlehrer]](#vorbereitung-klassenlehrer)
+  - [4.2 Noteneingabe [Fachlehrer]](#noteneingabe-fachlehrer)
+    - [4.2.1 Notensprünge](#notensprünge)
+  - [4.3 Wahlunterricht / Sprachfeststellungsprüfung [Fachlehrer]](#wahlunterricht--sprachfeststellungsprüfung-fachlehrer)
+  - [4.4 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#epochale-fächer-nur-2-halbjahr-klassenlehrer)
+  - [4.5 Eintragen der Fehltage [Klassenlehrer]](#eintragen-der-fehltage-klassenlehrer)
+  - [4.6 Versetzungswarnungen [Klassenlehrer]](#versetzungswarnungen-klassenlehrer)
+  - [4.7 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#bemerkungen-ags-und-avsv-einträge-fachlehrer)
+    - [4.7.1 Eintragen von AV/SV](#eintragen-von-avsv)
+    - [4.7.2 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+  - [4.8 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]](#bemerkungen-ags-und-endgültige-einträge-zum-avsv-klassenlehrer)
+    - [4.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
+    - [4.8.2 Bemerkungen, AGs: Übernehmen von Vorschlägen](#bemerkungen-ags-Übernehmen-von-vorschlägen)
+  - [4.9 DAZ-Schüler [Klassenlehrer]](#daz-schüler-klassenlehrer)
+  - [4.10 Abgangszeugnisse [Klassenlehrer]](#abgangszeugnisse-klassenlehrer)
+  - [4.11 Abschlusskontrolle [Klassenlehrer]](#abschlusskontrolle-klassenlehrer)
+- [5. Zeugniskonferenz [Klassenlehrer]](#zeugniskonferenz-klassenlehrer)
+- [6. Abschluss [Klassenlehrer]](#abschluss-klassenlehrer)
+- [7. praktische Links](#praktische-links)
+<!-- /toc -->
 
 ---
 
 <!-- unnumbered -->
 <!-- center -->
+# Testphase
+<!-- unnumbered -->
 ## ❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗
 <!-- /center -->
 
@@ -81,7 +115,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-## erster Überblick
+# erster Überblick
 
 <!-- width: 45% -->
 ![](Abbildungen/Menü.png)
@@ -95,7 +129,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-## FAQ
+# FAQ
 
 <!-- width: 75% -->
 ![](Abbildungen/Hilfe.png)
@@ -110,6 +144,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * weiteres folgt...
 
 ---
+# Eintragungsphase
 
 ## Vorbereitung [Klassenlehrer]
 
@@ -302,8 +337,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## DAZ-Schüler [Klassenlehrer]
 
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
+  * *todo*
   * Bemerkung verwenden (erreichbar unter „Sonstige Bemerkungen“): … hat an den Stunden im Fach …/in den Fächern … nicht teilgenommen, sondern den Unterricht Deutsch als Zweitsprache besucht.
-  * in entsprechenden Fächern kein „n.b.“ eintragen (Feld frei lassen).
+  * in entsprechenden Fächern kein `n.b.` eintragen (Feld frei lassen).
 
 ---
 
@@ -316,7 +352,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-# Abschlusskontrolle [Klassenlehrer]
+## Abschlusskontrolle [Klassenlehrer]
 
 * Checkliste: Einträge anklicken zum Erweitern
 `Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`<br><br>
@@ -356,9 +392,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-# Abschluss
+# Abschluss [Klassenlehrer]
 
-* alle Änderungen nach Konferenz werden im Programm markiert
+* alle Änderungen nach Konferenz werden im Programm markiert und somit klar dokumentiert
 * **Checkliste:** Druckbereitschaft geben
 
 ---
