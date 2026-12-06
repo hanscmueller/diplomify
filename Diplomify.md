@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->05.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->06.12.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -20,42 +20,54 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 <!-- unnumbered -->
 <!-- center -->
-## ❗ Willkommen zur Testphase – bitte Folgendes beachten ❗ 
+## ❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗
 <!-- /center -->
 
 ❗  Gerne alles ausprobieren und durchklicken
 * folgt der folgenden Anleitung (Klassenlehrer / Fachlehrer)
-* tragt Noten, Bemerkungen und AV/SV ein
+* erkundet Bereiche des Programms
+* tragt irgendwelche Noten, Bemerkungen und AV/SV ein
 * gebt Rückmeldungen, was ihr im Programm nicht findet, wo die Anleitung unklar oder fehlend ist etc.
 * das hilft mir und dem Kollegium später sicher sehr!
 
 ---
 
-**💡 Gut zu wissen in der Testphase:**
-* Noten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: „Alle Noten ändern“, Feld leer lassen, speichern
+**💡 Aufräumen / gut zu wissen für die Testphase:**
+* Noten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: „Alle Noten ändern“, folgendes Feld leer lassen, speichern
 * Vorschlag AV/SV löschen: Haken bei „Untätig der Klassenleitung zustimmen.“ wieder setzen.
 
-* Wenn alles gelöscht ist, sollte die Kachel wieder „nackt“ aussehen 
-* Notenwarnungen müssen aber händisch entfernt werden
+* Wenn alles gelöscht ist, sollte die Kachel in „Mein Unterricht“ wieder „nackt“ aussehen 
+* Notenwarnungen (diese verwenden wie später für Aprilwarnungen) sollten händisch entfernt werden
 
 ---
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->05.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->06.12.2026<!-- /date --><br><br>
 
-* Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden
-* Sprachfeststellungsprüfung noch nicht implementiert
-* teilweise unsinnige Fachspalten wegen Schülern, die nur einmal in einem Unterricht waren
+* möglicherweise Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Lösung melden
 
 
 ---
 
 ## allgemeine Hinweise
 
-* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Testphase, da gibt es für alle viel zu lernen. Trotz viel Vorarbeit wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten aber mit der Zeit allen Aufwand rechtfertigen.
-* Diese Anleitung ist (aufgrund des frühen Stadiums) nur an dieser Stelle und dieser Form zu finden. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später immer noch (völlig veraltet) benutzt werden.
-* Bitte unterstützt mich und alle anderen durch Rückmeldungen jeglicher Art – per Mail, Messenger oder auch GitHub (→ Issues). Das betrifft auch:
+* Diplomify fühlt sich anders an als KLV, das fasst du die Diplomity-Dokumentation so zusammen:
+
+> 1. Es gibt keine Klassendatei mehr<br> 2. Sie arbeiten in Ihrem Unterricht, nicht in der Klasse<br> 3. Wahlpflichtkurse sind eigene Fächer<br> 4. Jede Lehrkraft trägt selbst ein<br> 5. Arbeits- und Sozialverhalten wird abgestimmt<br> 6. Bemerkungen schreibt die Klassenleitung, Fachlehrkräfte schlagen vor<br> 7. Klassenleitung ist eine Rolle für ein Halbjahr
+
+* ausführliche Erklärung dieser Punkte: [Umstieg von KLV](https://docs.diplomify.de/s/academy/doc/umstieg-von-klv-so-arbeiten-sie-in-diplomify-USYvoNaYqr)
+
+❗ Konsequenz: deutliche Rollentrennung von Klassen- und Fachlehrer
+
+
+---
+
+
+* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Testphase, da gibt es für alle viel zu lernen. Trotz viel Vorarbeit wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten aber mit der Zeit den erhöhten Aufwand rechtfertigen.
+* Diese Anleitung wird nur an dieser Stelle und dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden.
+* Bitte unterstützt mich und alle anderen durch Rückmeldungen jeglicher Art – per Mail, Messenger oder auch GitHub (→ Issues). Das betrifft insbesondere:
+  * Eintragung einer zweiten Klassenleitung ab Jg. 9
   * fehlende Floskeln
   * unklare Anleitung
 > Vielen Dank!
@@ -68,12 +80,12 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 <!-- width: 45% -->
 ![](Abbildungen/Menü.png)
 
-  * Menüband oben
-    (1) Bewerten: für Klassenlehrer: Kontrolle über eingetragene Noten; Übernahme epochaler Fächer
-    (2) Klassenübersicht: Einstiegspunkt für Klassenlehrer für Vorbereitungen
-    (3) Mein Unterricht: Alles für Fachlehrer: Noten, AV/SV, Bemerkungen
+* Menüband oben
+  (1) Bewerten: für Klassenlehrer: Kontrolle über eingetragene Noten; Übernahme epochaler Fächer
+  (2) Klassenübersicht: Einstiegspunkt für Klassenlehrer für Vorbereitungen
+  (3) Mein Unterricht: Alles für Fachlehrer: Noten, AV/SV, Bemerkungen
 
-  * 💡 Klassenlehrer beginnen bei (2), alle anderen bei (3) 
+* 💡 **Klassenlehrer** beginnen bei (2), **Fachlehrer** bei (3) 
 
 ---
 
@@ -84,9 +96,11 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * im Aufbau...
 
-* gibt es eine Dokumentation des Tools? Ja, sehr ausführlich, erreichbar über die Schaltfläche im oberen Band rechts
-  * in der Dokumentation links oben ins Suchfeld tippen...
+* tagesaktuelle Hinweise über `Infocenter` im oberen Band
 
+* sehr ausführliche Dokumentation über Schaltfläche `Hilfe` im oberen Band rechts
+  * in der Dokumentation dann links oben ins Suchfeld tippen...
+<br>
 * weiteres folgt...
 
 ---
@@ -94,30 +108,30 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ## Vorbereitung [Klassenlehrer]
 
 1. Setzen der Zeugnisvorlage *[leider nicht automatisiert möglich]*
-`Klassenübersicht > Klasse auswählen > Reiter "Zeugnisse"`
+  `Klassenübersicht > Klasse auswählen > Reiter "Zeugnisse"`
 <!-- width: 10% -->
-![](Abbildungen/Zeugnisvorlage.png)
+  ![](Abbildungen/Zeugnisvorlage.png)
   * Klick auf Kopf `Standard`<br><br>
   * ❗ Dies möglichst als erstes machen, sonst klappen andere Dinge möglicherweise nicht wie erwartet
 
 ---
 
 2. Prüfen der Fächerliste
-`Bewerten`
+  `Bewerten`
   * ggf. Unterrichte an MLL melden, die offensichtlich falsch sind
     * z.B. eine 2. FS, bei der ein Schüler in zwei verschiedenen Kursen parallel ist – erkennbar an zwei `\` nebeneinander
   * sonst gegebenenfalls keine Ausgabe der Note auf Zeugnis
 <br><br>
 
 3. Anzeigen der Checkliste
-`Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`
+  `Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`
   * Ausklappen der Aufgaben per Mausklick
   * Offensichtlich gibt es noch einiges zu tun... ;-)
 
 ---
 
 4. AGs, Bemerkungen etc. für **alle** Schüler einer Klasse
-`Klassenübersicht > Av/Sv | Bemerkungen`
+  `Klassenübersicht > Av/Sv | Bemerkungen`
 <!-- width: 35% -->
 ![](Abbildungen/Stapelverarbeitung.png)
   * Verwenden des Stapelsymbols neben der Schülersuche
@@ -126,13 +140,13 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 5. Zuweisung / Kontrolle Musikzweig [nur b-Klassen]
-`Klassenübersicht > Reiter "Schüler"`
+  `Klassenübersicht > Reiter "Schüler"`
 
 <!-- width: 50% -->
 ![](Abbildungen/Musikprofil1.png)
-  * ersten Schüler anklicken, dann Klick auf Notensymbol: Enddatum in folgendem Dialog löschen, dann gilt das Musikprofil bis auf Widerruf bis Ende Jg. 10
+  * ersten Schüler anklicken, dann Klick auf Notensymbol in der Tag-Reihe: Enddatum in folgendem Dialog löschen, dann gilt das Musikprofil bis auf Widerruf bis Ende Jg. 10
 
-  * nun Anzeige des Notensymbols in Tagliste ganz links: 
+  * Kontrolle: nun Anzeige des Notensymbols in Tagliste ganz links: 
 <!-- width: 30% -->
 ![](Abbildungen/Musikprofil2.png)
  
@@ -154,18 +168,18 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-  * ❗ **auf keinen Fall Anhängsel `+` oder `-` eintragen**
-  > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
-  * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
-  * 💡 automatisches Speichern
-  * 💡 **Vormerken:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
+* ❗ **auf keinen Fall Anhängsel `+` oder `-` eintragen**
+> „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
+* 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
+* 💡 automatisches Speichern
+* 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
 <br>
-  * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
-    * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
+* fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
+  * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
 <br>
-  * falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
-    * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
-    * im schlimmsten Fall: Note verloren
+* falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
+  * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
+  * hierbei kann nur wenig passieren; im schlimmsten Fall ist Note verloren
 
 ---
 
@@ -176,9 +190,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ❗  müssen wegen der Umstellung auf Diplomify einmalig für dieses Halbjahr händisch geprüft werden *[leider nicht anders umsetzbar]*
 <!-- width: 10% -->
   ![](Abbildungen/Notensprung.png)
-  * in Abb. von links nach rechts: Symbol für Eingabe einer anderen als der aktuellen Fachlehrkraft; aktuelle Note, schlechter als 4; Vornote in Klammern; Indikator für Begründung des Notensprungs
-  * negativer Notensprung erkennbar an rot dargestellter Vornote
-  * roter Indikator gibt Notwendigkeit zur Begründung an; wird nach Eintragung der Begründung ausgeblendet
+* in Abb. oben von links nach rechts: Symbol für Eingabe einer anderen als der aktuellen Fachlehrkraft; aktuelle Note, schlechter als 4; Vornote in Klammern; Indikator für Notwendigkeit einer Begründung des Notensprungs
+* negativer Notensprung erkennbar an rot dargestellter Vornote
+* roter Indikator gibt Notwendigkeit zur Begründung an; wird nach Eintragung der Begründung ausgeblendet
 
 ---
 
@@ -325,7 +339,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-  * Zeugniskonferenz:
+  * (echte) Zeugniskonferenz:
     * automatische Speicherung von Änderungen während der Konferenz beim Wechsel auf den nächsten Schüler
     * ❗ letzter Schüler muss manuell gesichert werden (sonst fand für ihn keine Konferenz statt und das Zeugnis wird nicht gedruckt!)
     * im Formular erscheinen keine automatischen Bemerkungen wie:
