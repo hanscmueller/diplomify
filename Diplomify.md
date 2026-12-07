@@ -233,6 +233,13 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
+** 💡 AGs / Studienstunden als erledigt markieren **
+
+  * Klick auf `bewerten` der entsprechenden Kachel: Klick auf `offen` (oben neben dem Kursnamen), hier `Abgeschlossen` wählen → es erscheint hier nun `Abgeschlossen` und in der Übersicht der grüne Haken
+
+
+---
+
 ### Notensprünge
 
 `Mein Unterricht > bewerten`
@@ -253,8 +260,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * **Sprachfeststellungsprüfung:** 
   ❗ Eintragung nur von DJA
-  * Mein Unterricht > Unterricht hinzufügen > Button Sprachfeststellungsprüfung: Fach wählen; dann Button Zur Schülerauswahl; Auswahl Lehrer: DJA; Schüler wählen; Button Erstellen
-  * nun Noteneingabe über Kachel in Mein Unterricht
+  * `Mein Unterricht > Button Unterricht hinzufügen > Button Sprachfeststellungsprüfung`: Fach wählen; dann Button `Zur Schülerauswahl`; Auswahl Lehrer nicht verändern; Schüler per Anklicken wählen; Button `Erstellen`
+  * nun Noteneingabe über Kachel in `Mein Unterricht`
   * ggf. Kontrolle: Fach erscheint anstelle von Französisch auf dem Zeugnis
 
 ---
