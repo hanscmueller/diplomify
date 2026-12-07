@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->06.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->07.12.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -18,7 +18,6 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 # Inhaltsverzeichnis
-
 <!-- toc: github -->
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [Testphase](#testphase)
@@ -68,17 +67,17 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ---
 
 **💡 Aufräumen / gut zu wissen für die Testphase:**
-* Noten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: „Alle Noten ändern“, folgendes Feld leer lassen, speichern
-* Vorschlag AV/SV löschen: Haken bei „Untätig der Klassenleitung zustimmen.“ wieder setzen.
+* Noten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: `Alle Noten ändern`, folgendes Feld leer lassen, speichern
+* Vorschlag AV/SV löschen: Haken bei `Untätig der Klassenleitung zustimmen.` wieder setzen.
 
-* Wenn alles gelöscht ist, sollte die Kachel in „Mein Unterricht“ wieder „nackt“ aussehen 
+* Wenn alles gelöscht ist, sollte die Kachel in `Mein Unterricht` wieder im Ursprungszustand sein
 * Notenwarnungen (diese verwenden wie später für Aprilwarnungen) sollten händisch entfernt werden
 
 ---
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->06.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->07.12.2026<!-- /date --><br><br>
 
 * möglicherweise Fächer mit „unsinnigen“ Schülern in Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Lösung melden
 
@@ -99,19 +98,24 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * ausführliche Erklärung dieser Punkte: [Umstieg von KLV](https://docs.diplomify.de/s/academy/doc/umstieg-von-klv-so-arbeiten-sie-in-diplomify-USYvoNaYqr)
 
-❗ Konsequenz: deutliche Rollentrennung von Klassen- und Fachlehrer
+---
+
+❗ Konsequenzen:
+* deutliche Rollentrennung für Klassen- und Fachlehrer
+* als Fachlehrer sieht man nur den eigenen Unterricht
+* Bemerkungen (inkl. AV/SV) werden vom Fachlehrer vorgeschlagen, der Klassenlehrer übernimmt diese aufs Zeugnis
 
 
 ---
 
 
-* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Testphase und es gibt für alle viel zu lernen. Trotz umfangreicher Vorarbeiten wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten aber mit der Zeit den erhöhten Aufwand rechtfertigen.
+* Im ersten Durchgang sind wir bis zum Ausdruck der fertigen Zeugnisse selbstverständlich in einer Erprobungsphase. Trotz umfangreicher Vorarbeiten wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten zeitnah den Einarbeitungsaufwand rechtfertigen.
 * Diese Anleitung wird nur an dieser Stelle und dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden. 💡: Man kann im grauen Menüband rechts mit Klick auf das Gliederungssymbol `Outline` eine Seitengliederung einblenden, sehr praktisch!
 * Bitte unterstützt mich und alle anderen durch Rückmeldungen jeglicher Art – per Mail, Messenger oder auch GitHub (→ Issues). Das betrifft insbesondere:
   * Eintragung einer zweiten Klassenleitung ab Jg. 9
   * fehlende Floskeln
   * unklare Anleitung
-> Vielen Dank!
+> Vielen Dank und gutes Gelingen wünscht Hans (MLL)
 
 
 ---
@@ -173,7 +177,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-4. AGs, Bemerkungen etc. für **alle** Schüler einer Klasse
+4. Stapelverarbeitung: AGs, Bemerkungen etc. für **alle** Schüler einer Klasse
   `Klassenübersicht > Av/Sv | Bemerkungen`
 <!-- width: 35% -->
 ![](Abbildungen/Stapelverarbeitung.png)
@@ -184,18 +188,19 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 5. Zuweisung / Kontrolle Musikzweig [nur b-Klassen]
   `Klassenübersicht > Reiter "Schüler"`
-
+  * **Zuweisung in Musikprofil**
 <!-- width: 50% -->
 ![](Abbildungen/Musikprofil1.png)
-  * ersten Schüler anklicken, dann Klick auf Notensymbol in der Tag-Reihe: Enddatum in folgendem Dialog löschen, dann gilt das Musikprofil bis auf Widerruf bis Ende Jg. 10
+    * ersten Schüler in Klassenübersicht anklicken, dann Klick auf Notensymbol in der Tag-Reihe: Enddatum in folgendem Dialog löschen, dann gilt das Musikprofil bis auf Widerruf bis Ende Jg. 10
 
-  * Kontrolle: nun Anzeige des Notensymbols in Tagliste ganz links: 
+    * Kontrolle: nun Anzeige des Notensymbols in Tagliste ganz links: 
 <!-- width: 30% -->
 ![](Abbildungen/Musikprofil2.png)
- 
-  * zum Entfernen eines Schülers aus dem Musikprofil: Klick auf das linke Notensymbol
 
   💡 Die so getaggten Schüler erhalten die automatische Bemerkung auf dem Zeugnis: `... hat am besonderen Bildungsangebot Musik teilgenommen.`
+ 
+  * **Entfernen aus Musikprofil**
+    * Klick auf das linke Notensymbol in Tagliste
 
 ---
 
@@ -216,9 +221,11 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
 * 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
+<br>
 
 * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
   * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
+<br>
 
 * falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
   * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
@@ -246,8 +253,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * **Sprachfeststellungsprüfung:** 
   ❗ Eintragung nur von DJA
-  * `Mein Unterricht > Unterricht hinzufügen > Button Sprachfeststellungsprüfung`: Fach wählen; dann Button `Zur Schülerauswahl`; Auswahl Lehrer: DJA; Schüler wählen; Button `Erstellen`
-  * nun Noteneingabe über Kachel in `Mein Unterricht`
+  * Mein Unterricht > Unterricht hinzufügen > Button Sprachfeststellungsprüfung: Fach wählen; dann Button Zur Schülerauswahl; Auswahl Lehrer: DJA; Schüler wählen; Button Erstellen
+  * nun Noteneingabe über Kachel in Mein Unterricht
   * ggf. Kontrolle: Fach erscheint anstelle von Französisch auf dem Zeugnis
 
 ---
