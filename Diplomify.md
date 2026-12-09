@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->08.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->09.12.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -76,7 +76,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->08.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->09.12.2026<!-- /date --><br><br>
 
 * Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
 
@@ -285,48 +285,63 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Versetzungswarnungen [Klassenlehrer]
 
-* im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen [sonst erscheint Fehlermeldung auf Zeugnis]
+* im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen, sonst erscheint eine Fehlermeldung auf Zeugnis.
 * ansonsten:
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird von Diplomify noch umbenannt]* > Button Versetzungswarnungen"`
   * Auswahl der von KLV bekannten Abkürzungen: diese eintragen oder mit `+` auswählen
 
-  * **Halbjahreszeugnis:** Auszuwählen sind `NV1` bzw. `NV2` bei Gefährdung der Versetzung bzw. Gefährdung der Versetzung und des Verbleibes an der Schule. Standard: Kein Eintrag
-  * **Gesamtzeugnis:** Einzutragen sind ebenso `NV1` bzw. `NV2` bei Nichtversetzung bzw. Nichtversetzung und Abgang von der Schule. Standard: Kein Eintrag
-
 ---
 
-  * andere spezielle Einträge:
-
+  * **Zeugnis 1. Halbjahr**
 <!-- font-size: 80% -->
-<!-- widths: 10% 70% -->
+<!-- widths: 10% 30% 50% -->
 <!-- width: 90% -->
-| Kürzel | Bemerkung |
-| :--- | :--- |
-| `NV1r` | nur für Jg. 10: „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet“ |
-| `NV2r` | nur für Jg. 10: „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
-| `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer |
-| `NP` | für bestandene Nachprüfungen: „Versetzt in den x. Jahrgang.“ |
-| `U` | z.B. für ukrainische Schüler: „Rückt auf in den x. Jahrgang.“ |
+| Kürzel | Bemerkung Jg. 5–9 | Jg. 10 |
+| :--- | :--- | :--- |
+| `NV1` | „Die Versetzung ist gefährdet.“ | In Jahrgang 10: „Die Versetzung und der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| `NV2` | „Die Versetzung und der Verbleib an der Schule sind gefährdet.“ | In Jahrgang 10: „Die Versetzung, der Erweiterte Sekundarabschluss I und der Verbleib an der Schule sind gefährdet.“ |
+| `NV1r` | -/- | „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| `NV2r` | -/- | „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| Feld leer | (Versetzungsbemerkung leer) | (Versetzungsbemerkung leer) |
 
-<br>
+  * `NV1r` bzw. `NV2r`: mit KBL klären
+---
 
-  * bei `NV1r` bzw. `NV2r` ist auch der Realschulabschluss in Gefahr; dies mit KBL klären
+  * **Zeugnis 2. Halbjahr**
+<!-- font-size: 80% -->
+<!-- widths: 10% 40% 40% -->
+<!-- width: 90% -->
+| Kürzel | Bemerkung Jg. 5–9 | Jg. 10 |
+| :--- | :--- | :--- |
+| Feld leer | „Auf Beschluss der Klassenkonferenz versetzt.“ | „Auf Beschluss der Klassenkonferenz in die Einführungsphase der gymnasialen Oberstufe versetzt.“ |
+`NV1` oder `NV2` | „Auf Beschluss der Klassenkonferenz nicht versetzt.“ | s.l.
+| `NP` | „Versetzt in den (nächster Jahrgang). Jahrgang.“ | -/-
+| `U` | „Rückt auf in den (nächster Jahrgang). Jahrgang.“ | -/-
+| `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer | -/-
+
+❗ Keine weiteren Texte eintragen und Feld auch nicht anders entwerten, sonst steht auf dem Zeugnis „Eintrag fehlerhaft“.
+
 
 ---
 
 ## Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
 
 ❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
+<br>
 
 ### Eintragen von AV/SV
 
-`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)`
-  * Haken bei "Untätig der Klassenleitung zustimmen." rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
+`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
+  * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
+  * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
+
+---
 
 ### Eintragen von AGs und Studienstunden
 
-  * erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist
-  * Soll ein Schüler wegen häufigen Fehlens den Eintrag nicht erhalten, diesen in WebUntis aus dem Unterricht löschen und Meldung an MLL.
+  * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
+  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag nicht erhalten, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
+  * Soll ein Schüler den automatischen Eintrag erhalten, auch wenn er zunächst nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
 
 ---
 
