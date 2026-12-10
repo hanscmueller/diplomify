@@ -8,7 +8,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->09.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->10.12.2026<!-- /date --><br><br><br>
 <!-- font-size: 80% -->
 <!-- width: 75% -->
 Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
@@ -76,7 +76,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->09.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->10.12.2026<!-- /date --><br><br>
 
 * Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
 
@@ -285,7 +285,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Versetzungswarnungen [Klassenlehrer]
 
-* im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen, sonst erscheint eine Fehlermeldung auf Zeugnis.
+❗ im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen, sonst erscheint eine Fehlermeldung auf dem Zeugnis.
 * ansonsten:
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird von Diplomify noch umbenannt]* > Button Versetzungswarnungen"`
   * Auswahl der von KLV bekannten Abkürzungen: diese eintragen oder mit `+` auswählen
@@ -296,10 +296,10 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 <!-- font-size: 80% -->
 <!-- widths: 10% 30% 50% -->
 <!-- width: 90% -->
-| Kürzel | Bemerkung Jg. 5–9 | Jg. 10 |
+| Kürzel | Bemerkung Jg. 5–9 | Bemerkung Jg. 10 |
 | :--- | :--- | :--- |
-| `NV1` | „Die Versetzung ist gefährdet.“ | In Jahrgang 10: „Die Versetzung und der Erweiterte Sekundarabschluss I sind gefährdet.“ |
-| `NV2` | „Die Versetzung und der Verbleib an der Schule sind gefährdet.“ | In Jahrgang 10: „Die Versetzung, der Erweiterte Sekundarabschluss I und der Verbleib an der Schule sind gefährdet.“ |
+| `NV1` | „Die Versetzung ist gefährdet.“ | „Die Versetzung und der Erweiterte Sekundarabschluss I sind gefährdet.“ |
+| `NV2` | „Die Versetzung und der Verbleib an der Schule sind gefährdet.“ | „Die Versetzung, der Erweiterte Sekundarabschluss I und der Verbleib an der Schule sind gefährdet.“ |
 | `NV1r` | -/- | „Die Versetzung und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
 | `NV2r` | -/- | „Die Versetzung und der Verbleib auf der Schule und damit der Sekundarabschluss I - Realschulabschluss sowie der Erweiterte Sekundarabschluss I sind gefährdet.“ |
 | Feld leer | (Versetzungsbemerkung leer) | (Versetzungsbemerkung leer) |
@@ -311,15 +311,13 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 <!-- font-size: 80% -->
 <!-- widths: 10% 40% 40% -->
 <!-- width: 90% -->
-| Kürzel | Bemerkung Jg. 5–9 | Jg. 10 |
+| Kürzel | Bemerkung Jg. 5–9 | Bemerkung Jg. 10 |
 | :--- | :--- | :--- |
 | Feld leer | „Auf Beschluss der Klassenkonferenz versetzt.“ | „Auf Beschluss der Klassenkonferenz in die Einführungsphase der gymnasialen Oberstufe versetzt.“ |
 `NV1` oder `NV2` | „Auf Beschluss der Klassenkonferenz nicht versetzt.“ | s.l.
 | `NP` | „Versetzt in den (nächster Jahrgang). Jahrgang.“ | -/-
 | `U` | „Rückt auf in den (nächster Jahrgang). Jahrgang.“ | -/-
 | `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer | -/-
-
-❗ Keine weiteren Texte eintragen und Feld auch nicht anders entwerten, sonst steht auf dem Zeugnis „Eintrag fehlerhaft“.
 
 
 ---
@@ -340,8 +338,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ### Eintragen von AGs und Studienstunden
 
   * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
-  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag nicht erhalten, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
-  * Soll ein Schüler den automatischen Eintrag erhalten, auch wenn er zunächst nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
+  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag **nicht erhalten**, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
+  * Soll ein Schüler den automatischen Eintrag **erhalten**, auch wenn er (noch) nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
 
 ---
 
