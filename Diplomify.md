@@ -243,9 +243,10 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 `Mein Unterricht > bewerten`
 
-❗  müssen wegen der Umstellung auf Diplomify einmalig für dieses Halbjahr händisch geprüft werden *[leider nicht anders umsetzbar]*
+❗  müssen wegen der Umstellung auf Diplomify **einmalig** für dieses Halbjahr händisch geprüft werden *[leider nicht anders umsetzbar...]*
 <!-- width: 10% -->
   ![](Abbildungen/Notensprung.png)
+Folgendes ab Sommer 2027:
 * in Abb. oben von links nach rechts: Symbol für Eingabe einer anderen als der aktuellen Fachlehrkraft; aktuelle Note, schlechter als 4; Vornote in Klammern; Indikator für Notwendigkeit einer Begründung des Notensprungs
 * negativer Notensprung erkennbar an rot dargestellter Vornote
 * roter Indikator gibt Notwendigkeit zur Begründung an; wird nach Eintragung der Begründung ausgeblendet
@@ -389,7 +390,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Abschlusskontrolle [Klassenlehrer]
 
-* Notenübersicht (wie zuvor bei KLV per analoger Liste): *todo*
+* Notenübersicht inkl. Sprünge, Noten 5 und 6 sowie AV/SV (ähnlich wie zuvor analoge Liste aus KLV): `Klassenübersicht > Schüler > Button "Zusammenfassung" (unter der Liste) > "Konferenzübersicht drucken"`
+* **Fehltage** fehlen leider in dieser Zusammenstellung, hierfür `Fehltage` drucken
+<br>
 
 * Checkliste: Einträge anklicken zum Erweitern
 `Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts) > Punkte prüfen auf Haken prüfen`<br><br>
