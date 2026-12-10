@@ -259,7 +259,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 * **Sprachfeststellungsprüfung:** 
   ❗ Eintragung nur von DJA
-  * `Mein Unterricht > Button Unterricht hinzufügen > Button Sprachfeststellungsprüfung`: Fach wählen; dann Button `Zur Schülerauswahl`; Auswahl Lehrer nicht verändern; Schüler per Anklicken wählen; Button `Erstellen`
+  * `Mein Unterricht > Button "Unterricht hinzufügen" > Button "Sprachfeststellungsprüfung" > Fach wählen > dann Button "Zur Schülerauswahl"`; Auswahl Lehrer nicht verändern; Schüler per Anklicken wählen; Button `Erstellen`
   * nun Noteneingabe über Kachel in `Mein Unterricht`
   * ggf. Kontrolle: Fach erscheint anstelle von Französisch auf dem Zeugnis
 
@@ -287,7 +287,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ❗ im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen, sonst erscheint eine Fehlermeldung auf dem Zeugnis.
 * ansonsten:
-`Klassenübersicht > Reiter "Av/Sv | Bemerkungen > Berufsbildung *todo [wird von Diplomify noch umbenannt]* > Button Versetzungswarnungen"`
+`Klassenübersicht > Reiter "Av/Sv | Bemerkungen" > Versetzungsbemerkung > Button "Versetzungswarnungen"`
   * Auswahl der von KLV bekannten Abkürzungen: diese eintragen oder mit `+` auswählen
 
 ---
@@ -389,8 +389,10 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ## Abschlusskontrolle [Klassenlehrer]
 
+* Notenübersicht (wie zuvor bei KLV per analoger Liste): *todo*
+
 * Checkliste: Einträge anklicken zum Erweitern
-`Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts)`<br><br>
+`Klassenübersicht > Klasse auswählen > Checkliste anzeigen (oben rechts) > Punkte prüfen auf Haken prüfen`<br><br>
   * `Noten eigetragen`: Fächer mit Kollegen anklicken und prüfen, ggf. über Button oben Mitte Kollegen erinnern
 
 ---
@@ -429,7 +431,7 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 # Abschluss [Klassenlehrer]
 
-* alle Änderungen nach Konferenz werden im Programm markiert und somit klar dokumentiert
+* alle nach der Konferenz erfolgten Änderungen werden im Programm markiert und somit dokumentiert
 * **Checkliste:** Druckbereitschaft geben
 
 ---
