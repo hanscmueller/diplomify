@@ -2,7 +2,6 @@
 <!-- numbering -->
 <!-- center -->
 <!-- font-size: 140% -->
-<!-- unnumbered -->
 **Noteneintragung in Diplomify**
 <!-- /font-size -->
 <!-- font-size: 120% -->
@@ -11,8 +10,8 @@
 Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
-<!-- unnumbered -->
-### Link zum Programm: [kks.diplomify.de](https://kks.diplomify.de)
+<!-- font-size: 120% -->
+**Link zum Programm: [kks.diplomify.de](https://kks.diplomify.de)**
 <br>
 
 <!-- font-size: 80% -->
@@ -25,7 +24,6 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 # Inhaltsverzeichnis
 <!-- toc: github -->
-    - [Link zum Programm: kks.diplomify.de](#link-zum-programm-kksdiplomifyde)
 - [1. Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [Testphase](#testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
