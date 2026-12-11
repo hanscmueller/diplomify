@@ -8,10 +8,15 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->10.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
+
+<!-- center -->
+### Link zum Programm: [kks.diplomify.de](https://kks.diplomify.de)
+<br>
+
 <!-- font-size: 80% -->
 <!-- width: 75% -->
-Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
+**Hinweis:** Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet.
 <!-- /width -->
 <!-- /center -->
 
@@ -19,7 +24,8 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 # Inhaltsverzeichnis
 <!-- toc: github -->
-- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+    - [Link zum Programm: kks.diplomify.de](#link-zum-programm-kksdiplomifyde)
+- [1. Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [Testphase](#testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
   - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
@@ -60,23 +66,24 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 ❗  Gerne alles ausprobieren und durchklicken
 * Folgt der folgenden Anleitung (Klassenlehrer / Fachlehrer).
 * Erkundet die Bereiche des Programms.
-* Tragt irgendwelche Noten, Bemerkungen und AV/SV ein.
+* Tragt endgültige, aber auch beliebige Noten, Bemerkungen und AV/SV ein.
 * Gebt Rückmeldungen, was ihr im Programm nicht findet, wo die Anleitung unklar oder fehlend ist etc.
 * Das hilft mir und dem Kollegium später sicher sehr!
 
 ---
 
-**💡 Aufräumen / gut zu wissen für die Testphase:**
-* Noten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: `Alle Noten ändern`, folgendes Feld leer lassen, speichern.
-* Vorschlag AV/SV löschen: Haken bei `Untätig der Klassenleitung zustimmen.` wieder setzen.
-* Wenn alles gelöscht ist, sollte die Kachel in `Mein Unterricht` wieder im Ursprungszustand sein.
-* Notenwarnungen (diese verwenden wie später für Aprilwarnungen) sollten händisch entfernt werden.
+**💡 Aufräumen von Testeinträgen / gut zu wissen für die Testphase:**
+* alles Eingetragene bleibt bestehen
+* Testnoten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: `Alle Noten ändern`, folgendes Feld leer lassen, speichern.
+* Testvorschläge AV/SV löschen: Haken bei `Untätig der Klassenleitung zustimmen.` wieder setzen.
+* Kontrolle: Wenn alles gelöscht ist, sollte die Kachel in `Mein Unterricht` wieder im Ursprungszustand sein.
+* testweise gemachte Notenwarnungen (diese verwenden wie später für Aprilwarnungen) sollten händisch entfernt werden.
 
 ---
 
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->10.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->11.12.2026<!-- /date --><br><br>
 
 * Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
 
@@ -107,9 +114,9 @@ Hinweis: Aus Gründen der besseren Lesbarkeit wird im Folgenden auf die gleichze
 
 ---
 
-
 * Im ersten Durchgang sind wir bis zum Ausdruck der Zeugnisse selbstverständlich in einer Erprobungsphase. Trotz umfangreicher Vorarbeiten wird sicherlich noch nicht alles so rund laufen wie zuletzt mit KLV. Die Vorteile von Diplomify sollten zeitnah den Einarbeitungsaufwand rechtfertigen.
-* Diese Anleitung wird nur an dieser Stelle und in dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden. 💡: Man kann im grauen Menüband rechts mit Klick auf das Gliederungssymbol `Outline` eine Seitengliederung einblenden, sehr praktisch zum Navigieren!
+* Diese Anleitung wird nur an dieser Stelle und in dieser Form zu finden sein. Ich erstelle keine pdfs, die dann aufgehoben und Jahre später (völlig veraltet) benutzt werden. Beachtet alle Schaltflächen von GitHub nicht weiter, sie werden nicht benötigt (und lassen sich leider nicht ausblenden).
+💡: Man kann im grauen Menüband rechts mit Klick auf das Gliederungssymbol `Outline` eine Seitengliederung einblenden, sehr praktisch zum Navigieren!
 * Bitte unterstützt mich und alle anderen durch Rückmeldungen jeglicher Art – per Mail, Messenger oder auch GitHub (→ Issues). Das betrifft insbesondere:
   * Eintragung einer zweiten Klassenleitung ab Jg. 9
   * fehlende Floskeln
@@ -414,7 +421,7 @@ Folgendes ab Sommer 2027:
 
 # Zeugniskonferenz [Klassenlehrer]
 
-`Klassenübersicht > Klasse auswählen > Zeugniskonferenz starten > (oben rechts)`<br><br>
+`Klassenübersicht > Klasse auswählen > Zeugniskonferenz starten > (oben rechts)`<br>
   * ❗ gute Idee: Simulation einer Testkonferenz 
     * Unterschied zur „echten“ Konferenz: Änderungen werden nicht abgespeichert.
   * `Zur Klassenübersicht` (unten) beendet die Testkonferenz
