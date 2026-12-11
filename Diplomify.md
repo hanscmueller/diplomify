@@ -11,6 +11,7 @@
 Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
+<!-- unnumbered -->
 ### Link zum Programm: [kks.diplomify.de](https://kks.diplomify.de)
 <br>
 
