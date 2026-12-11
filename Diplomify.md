@@ -22,9 +22,10 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 ---
 
+<!-- unnumbered -->
 # Inhaltsverzeichnis
 <!-- toc: github -->
-- [1. Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [Testphase](#testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
   - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
