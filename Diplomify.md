@@ -227,19 +227,23 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 
 ## 🟠 Noteneingabe [Fachlehrer]
 
-`Mein Unterricht > bewerten`
+`Mein Unterricht`
 
-<!-- width: 55% -->
+<!-- width: 35% -->
 ![](Abbildungen/Unterricht.png)
-  * **(1)** „bewerten“ auf Unterrichtskachel; hierüber fortfahren
+  * **(1)** Abschnitt „bewerten“ auf Unterrichtskachel: per Klick hierauf fortfahren zur folgenden Übersicht
   * **(2)** Fortschrittsbalken
   * **(3)** Haken für abgeschlossene Eingabe
 
 ---
 
-* Übersicht
-<!-- width: 85% -->
+<!-- width: 40% -->
 ![](Abbildungen/Übersicht_Eingabe.png)
+  * **(1)** Feld für Noteneintragung
+  * **(2)** Bereich mit Versetzungsbemerkung, Arbeitsgemeinschaften, sonstige Bemerkungen
+  * **(3)** Bereich mit AV/SV
+  * **(4)** Button zum Entfernen eines Schülers auf der Lerngruppe
+  * **(5)** Buttons für April-/Oktoberwarnungen
 
 ---
 
