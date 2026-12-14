@@ -50,13 +50,13 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
     - [4.2.1 falsche / fehlende Schüler](#falsche--fehlende-schüler)
     - [4.2.2 💡 AGs / Studienstunden als erledigt markieren](#-ags--studienstunden-als-erledigt-markieren)
     - [4.2.3 Notensprünge](#notensprünge)
-  - [4.3 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
-  - [4.4 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
-  - [4.5 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
-  - [4.6 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
-  - [4.7 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
-    - [4.7.1 Eintragen von AV/SV](#eintragen-von-avsv)
-    - [4.7.2 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+  - [4.3 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
+    - [4.3.1 Eintragen von AV/SV](#eintragen-von-avsv)
+    - [4.3.2 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+  - [4.4 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
+  - [4.5 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
+  - [4.6 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
+  - [4.7 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
   - [4.8 🔵 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]](#-bemerkungen-ags-und-endgültige-einträge-zum-avsv-klassenlehrer)
     - [4.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
     - [4.8.2 Bemerkungen, AGs: Übernehmen von Vorschlägen](#bemerkungen-ags-Übernehmen-von-vorschlägen)
@@ -278,6 +278,27 @@ Folgendes ab Sommer 2027:
 
 ---
 
+## 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
+
+❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
+<br>
+
+### Eintragen von AV/SV
+
+`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
+  * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
+  * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
+
+---
+
+### Eintragen von AGs und Studienstunden
+
+  * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
+  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag **nicht erhalten**, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
+  * Soll ein Schüler den automatischen Eintrag **erhalten**, auch wenn er (noch) nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
+
+---
+
 
 ## 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]
 
@@ -344,28 +365,6 @@ Folgendes ab Sommer 2027:
 | `NP` | „Versetzt in den (nächster Jahrgang). Jahrgang.“ | -/-
 | `U` | „Rückt auf in den (nächster Jahrgang). Jahrgang.“ | -/-
 | `leer` | für z.B. Wechsel auf Realschule: Feld Versetzung bleibt leer | -/-
-
-
----
-
-## 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
-
-❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
-<br>
-
-### Eintragen von AV/SV
-
-`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
-  * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
-  * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
-
----
-
-### Eintragen von AGs und Studienstunden
-
-  * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
-  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag **nicht erhalten**, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
-  * Soll ein Schüler den automatischen Eintrag **erhalten**, auch wenn er (noch) nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
 
 ---
 
