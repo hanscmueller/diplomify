@@ -123,7 +123,7 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 
 ❗ Konsequenzen:
 * deutliche Rollentrennung für Klassen- und Fachlehrer
-* als Fachlehrer man nur eigener Unterricht einsehbar
+* als Fachlehrer nur eigener Unterricht einsehbar
 * Vorschlag von Bemerkungen (inkl. AV/SV) durch Fachlehrer, Übernahme durch Klassenlehrer aufs Zeugnis
 
 
@@ -187,7 +187,7 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 2. Prüfen der Fächerliste
   `Bewerten`
   * ggf. Unterrichte an MLL melden, die offensichtlich falsch sind
-    * z.B. eine 2. FS, bei der ein Schüler in zwei verschiedenen Kursen parallel ist – erkennbar an zwei `\` nebeneinander
+    * z.B. eine 2. FS, bei der ein Schüler in zwei verschiedenen Lerngruppen parallel ist – erkennbar an zwei `\` nebeneinander
   * sonst gegebenenfalls keine Ausgabe der Note auf Zeugnis
 <br><br>
 
@@ -231,46 +231,54 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 
 <!-- width: 55% -->
 ![](Abbildungen/Unterricht.png)
-  * **(1)** „bewerten“ auf Kachel für Unterricht klicken
+  * **(1)** „bewerten“ auf Unterrichtskachel; hierüber fortfahren
   * **(2)** Fortschrittsbalken
   * **(3)** Haken für abgeschlossene Eingabe
 
 ---
 
+* Übersicht
+<!-- width: 85% -->
+![](Abbildungen/Übersicht_Eingabe.png)
+
+---
+
+* Noteneintrag → Feld **(1)**
 * ❗ **auf keinen Fall Anhängsel `+` oder `-` eintragen**
 > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
 <br>
-* Warnung für knapp ausreichend: `Sonstige Bemerkungen > Vorschläge`: Floskel auswählen
+* Warnung für knapp ausreichend: `Individuelle Vorschläge > Sonstige Bemerkungen > Vorschläge` → Bereich **(2)**, Floskel auswählen 
 <br>
-* 💡 **Vormerken für kommenden April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
+* 💡 **Vormerken für kommenden April:** Notenwarnung für November-/Aprilwarnungen → Buttons **(5)**
 <br>
 
 ---
 
 ### falsche / fehlende Schüler in Lerngruppen
 
-* **fehlendes Kind** im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
-  * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
+* **fehlendes Kind** im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`: Namen eintippen, mit `+` aus Liste hinzufügen
+  * ❗ Lerngruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
 <br>
 
-* **falsches Kind** im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
+* **falsches Kind** im Unterricht: Auswählen, roter Button **(4)** `entfernen` (rechts neben dem Namen):
   * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
   * 💡 hierbei kann nur wenig passieren; im schlimmsten Fall ist Note verloren
+
 
 ---
 
 ### 💡 AGs / Studienstunden als erledigt markieren
 
-  * Klick auf `bewerten` der entsprechenden Kachel: Klick auf `offen` (oben neben dem Kursnamen), hier `Abgeschlossen` wählen → es erscheint hier nun `Abgeschlossen` und in der Übersicht der grüne Haken
+  * Klick auf `bewerten` der entsprechenden Kachel: Klick auf `offen` (oben neben dem Namen der Lerngruppe), hier `Abgeschlossen` wählen → es erscheint hier nun `Abgeschlossen` und in der Übersicht der grüne Haken
 
 
 ---
 
 ### Notensprünge
 
-`Mein Unterricht > bewerten`
+`Mein Unterricht > bewerten > Begründung für Notensprung`
 
 ❗  müssen wegen der Umstellung auf Diplomify **einmalig** für dieses Halbjahr händisch geprüft werden *[leider nicht anders umsetzbar...]*
 <!-- width: 10% -->
@@ -284,20 +292,23 @@ Folgendes ab Sommer 2027:
 
 ## 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
 
-❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
-<br>
-
 ### Eintragen von AGs und Studienstunden
 
   * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
-  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag **nicht erhalten**, diesen aus dem Unterricht löschen: `Mein Unterricht > bewerten`: entsprechenden Schüler links auswählen, roten Button `entfernen` drücken neben entsprechendem Schülernamen
-  * Soll ein Schüler den automatischen Eintrag **erhalten**, auch wenn er (noch) nicht im Kurs auftaucht: `Mein Unterricht > bewerten`: Schüler*in suchen / hinzufügen: Namen eintippen, mit `+` aus Liste hinzufügen
+  * Soll ein Schüler wegen häufigen Fehlens o.ä. den automatischen Eintrag **nicht erhalten**, diesen aus dem Unterricht löschen (s.o.)
+  * Soll ein Schüler den automatischen Eintrag **erhalten**, auch wenn er (noch) nicht in Lerngruppe auftaucht: Schüler der Lerngruppe hinzufügen (s.o.)
 
 ---
 
 
 ### Bemerkungen
-`Mein Unterricht > bewerten > Abschnitt Individuelle Vorschläge > Sonstige Bemerkungen` 
+
+`Mein Unterricht > bewerten > Abschnitt "Individuelle Vorschläge" > Sonstige Bemerkungen`
+  * → Abschnitt **(2)**
+
+  ❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
+<br>
+
   * Vorschläge eintragen, dafür nach Möglichkeit Floskeln (über Button `Vorschläge` verwenden; `...` für Vornamen muss hier nicht geändert werden, das übernimmt Klassenleitung bei Prüfung und Übernahme aufs Zeugnis
   * Wünsche für weitere häufig benötigte Vorschläge MLL melden
 
@@ -306,7 +317,8 @@ Folgendes ab Sommer 2027:
 
 ### Eintragen von AV/SV
 
-`Mein Unterricht > bewerten > Lernentwicklung und Verhalten > Arbeits- & Sozialverhalten (AV/SV)` 
+`Mein Unterricht > bewerten > Abschnitt "Lernentwicklung & Verhalten" > Arbeits- & Sozialverhalten (AV/SV)`
+  * → Abschnitt **(3)**
   * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
   * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
 
