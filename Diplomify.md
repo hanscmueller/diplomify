@@ -37,14 +37,16 @@ Schnell-Orientierung:
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
 - [⚪ Testphase](#-testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
-  - [1.1 ⚪ Bekannte Fehler, unvollständige Umsetzungen](#-bekannte-fehler-unvollständige-umsetzungen)
-  - [1.2 ⚪ allgemeine Hinweise](#-allgemeine-hinweise)
+  - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
+  - [1.2 allgemeine Hinweise](#allgemeine-hinweise)
 - [2. ⚪ erster Überblick](#-erster-Überblick)
 - [3. ⚪ FAQ](#-faq)
 - [4. Eintragungsphase](#eintragungsphase)
   - [4.1 🔵 Vorbereitung [Klassenlehrer]](#-vorbereitung-klassenlehrer)
   - [4.2 🟠 Noteneingabe [Fachlehrer]](#-noteneingabe-fachlehrer)
-    - [4.2.1 Notensprünge](#notensprünge)
+    - [4.2.1 falsche / fehlende Schüler](#falsche--fehlende-schüler)
+    - [4.2.2 💡 AGs / Studienstunden als erledigt markieren](#-ags--studienstunden-als-erledigt-markieren)
+    - [4.2.3 Notensprünge](#notensprünge)
   - [4.3 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
   - [4.4 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
   - [4.5 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
@@ -90,7 +92,7 @@ Schnell-Orientierung:
 
 ---
 
-## ⚪ Bekannte Fehler, unvollständige Umsetzungen
+## Bekannte Fehler, unvollständige Umsetzungen
 
 ❗ Stand: <!-- date -->14.12.2026<!-- /date --><br><br>
 
@@ -99,7 +101,7 @@ Schnell-Orientierung:
 
 ---
 
-## ⚪ allgemeine Hinweise
+## allgemeine Hinweise
 
 * Diplomify fühlt sich anders an als KLV, das fasst du die Diplomity-Dokumentation so zusammen:
 
@@ -238,6 +240,10 @@ Schnell-Orientierung:
 * 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
 <br>
 
+---
+
+### falsche / fehlende Schüler
+
 * fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
   * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
 <br>
@@ -248,7 +254,7 @@ Schnell-Orientierung:
 
 ---
 
-** 💡 AGs / Studienstunden als erledigt markieren **
+### 💡 AGs / Studienstunden als erledigt markieren
 
   * Klick auf `bewerten` der entsprechenden Kachel: Klick auf `offen` (oben neben dem Kursnamen), hier `Abgeschlossen` wählen → es erscheint hier nun `Abgeschlossen` und in der Übersicht der grüne Haken
 
