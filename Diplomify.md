@@ -21,9 +21,12 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 <!-- /center -->
 
 ---
-Schnell-Orientierung:
+<!-- font-size: 120% -->
+**💡 Schnell-Orientierung:**
+<!-- widths: 30% 30% -->
+<!-- width: 60% -->
 | Farbe | Gruppe |
-| :--- | :---: |
+| :---: | :---: |
 | ⚪ | alle |
 | 🔵 | nur Klassenlehrer |
 | 🟠 | nur Fachlehrer |
