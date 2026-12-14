@@ -249,8 +249,10 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
 <br>
+
 * Warnung für knapp ausreichend: `Individuelle Vorschläge > Sonstige Bemerkungen > Vorschläge` → Bereich **(2)**, Floskel auswählen 
 <br>
+
 * 💡 **Vormerken für kommenden April:** Notenwarnung für November-/Aprilwarnungen → Buttons **(5)**
 <br>
 
