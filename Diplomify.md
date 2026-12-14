@@ -306,7 +306,7 @@ Folgendes ab Sommer 2027:
 
 ### Eintragen von AV/SV
 
-`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
+`Mein Unterricht > bewerten > Lernentwicklung und Verhalten > Arbeits- & Sozialverhalten (AV/SV)` 
   * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
   * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
 
