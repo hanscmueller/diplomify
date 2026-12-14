@@ -47,19 +47,20 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 - [4. Eintragungsphase](#eintragungsphase)
   - [4.1 🔵 Vorbereitung [Klassenlehrer]](#-vorbereitung-klassenlehrer)
   - [4.2 🟠 Noteneingabe [Fachlehrer]](#-noteneingabe-fachlehrer)
-    - [4.2.1 falsche / fehlende Schüler](#falsche--fehlende-schüler)
+    - [4.2.1 falsche / fehlende Schüler in Lerngruppen](#falsche--fehlende-schüler-in-lerngruppen)
     - [4.2.2 💡 AGs / Studienstunden als erledigt markieren](#-ags--studienstunden-als-erledigt-markieren)
     - [4.2.3 Notensprünge](#notensprünge)
   - [4.3 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
-    - [4.3.1 Eintragen von AV/SV](#eintragen-von-avsv)
-    - [4.3.2 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+    - [4.3.1 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+    - [4.3.2 Bemerkungen](#bemerkungen)
+    - [4.3.3 Eintragen von AV/SV](#eintragen-von-avsv)
   - [4.4 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
   - [4.5 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
   - [4.6 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
   - [4.7 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
-  - [4.8 🔵 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]](#-bemerkungen-ags-und-endgültige-einträge-zum-avsv-klassenlehrer)
+  - [4.8 🔵 endgültige Einträge zum AV/SV sowie Bemerkungen und AGs [Klassenlehrer]](#-endgültige-einträge-zum-avsv-sowie-bemerkungen-und-ags-klassenlehrer)
     - [4.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
-    - [4.8.2 Bemerkungen, AGs: Übernehmen von Vorschlägen](#bemerkungen-ags-Übernehmen-von-vorschlägen)
+    - [4.8.2 Übernehmen von Vorschlägen zu Bemerkungen und AGs](#Übernehmen-von-vorschlägen-zu-bemerkungen-und-ags)
   - [4.9 🔵 DAZ-Schüler [Klassenlehrer]](#-daz-schüler-klassenlehrer)
   - [4.10 🔵 Abgangszeugnisse [Klassenlehrer]](#-abgangszeugnisse-klassenlehrer)
   - [4.11 🔵 Abschlusskontrolle [Klassenlehrer]](#-abschlusskontrolle-klassenlehrer)
@@ -240,20 +241,23 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
-* 💡 **Vormerken für April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
+<br>
+* Warnung für knapp ausreichend: `Sonstige Bemerkungen > Vorschläge`: Floskel auswählen
+<br>
+* 💡 **Vormerken für kommenden April:** Buttons im Abschnitt Notenwarnung für November-/Aprilwarnungen
 <br>
 
 ---
 
-### falsche / fehlende Schüler
+### falsche / fehlende Schüler in Lerngruppen
 
-* fehlendes Kind im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
+* **fehlendes Kind** im Unterricht: über Suchfeld `Schüler*in suchen / hinzufügen`
   * ❗ Gruppenzugehörigkeit notwendig für automatische Bemerkungen in AGs oder Studienstunden
 <br>
 
-* falsches Kind im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
+* **falsches Kind** im Unterricht: Auswählen, roter Button `entfernen` (rechts neben dem Namen):
   * Rückgängig: über Suchfeld `Schüler*in suchen / hinzufügen` (s.o.)
-  * hierbei kann nur wenig passieren; im schlimmsten Fall ist Note verloren
+  * 💡 hierbei kann nur wenig passieren; im schlimmsten Fall ist Note verloren
 
 ---
 
@@ -283,14 +287,6 @@ Folgendes ab Sommer 2027:
 ❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
 <br>
 
-### Eintragen von AV/SV
-
-`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
-  * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
-  * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
-
----
-
 ### Eintragen von AGs und Studienstunden
 
   * Erfolgt automatisch, wenn Schüler in WebUntis der AG bzw. der Studienstunde zugeordnet ist.
@@ -299,6 +295,22 @@ Folgendes ab Sommer 2027:
 
 ---
 
+
+### Bemerkungen
+`Mein Unterricht > bewerten > Abschnitt Individuelle Vorschläge > Sonstige Bemerkungen` 
+  * Vorschläge eintragen, dafür nach Möglichkeit Floskeln (über Button `Vorschläge` verwenden; `...` für Vornamen muss hier nicht geändert werden, das übernimmt Klassenleitung bei Prüfung und Übernahme aufs Zeugnis
+  * Wünsche für weitere häufig benötigte Vorschläge MLL melden
+
+
+---
+
+### Eintragen von AV/SV
+
+`Mein Unterricht > bewerten > Abschnitt Arbeits- & Sozialverhalten (AV/SV)` 
+  * Standard ist `C`; falls dies gewünscht ist, ist nichts zu tun
+  * ansonsten: Haken bei „Untätig der Klassenleitung zustimmen.“ rausnehmen; Bewertung setzen; ggf. Begründung einfügen<br><br>
+
+---
 
 ## 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]
 
@@ -368,20 +380,20 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## 🔵 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]
+## 🔵 endgültige Einträge zum AV/SV sowie Bemerkungen und AGs [Klassenlehrer]
 
 ### Prüfen und Eintragen AV/SV
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
-  * Vorbelegung für alle Schüler ist `F`; hier erscheint *kein* Eintrag im Zeugnis
+  * Vorbelegung für alle Schüler ist `F`; dies ist ein Platzhalter, hier erscheint *kein* Eintrag im Zeugnis
 <!-- width: 35% -->
 ![](Abbildungen/AVSV.png)
   * Klick auf Kopf AV bzw. SV links: „alle ausfüllen: C“ (belegt zunächst alle Schüler mit C)
-  * für Anpassungen bei Abweichungen von `C`: Regler rechts entsprechend setzen, Einschätzung des Klassenkollegiums ist über Anzahlen oberhalb des Reglers erkennbar; für `D` und `E` Text ins Feld Bemerkungen eintragen, dabei das Symbol `</>` für Wahl des Vornamens bzw. Platzhalter `/vorname` verwenden.
+  * für Anpassungen bei Abweichungen von `C`: Regler rechts entsprechend setzen, Einschätzung des Klassenkollegiums ist über Anzahlen oberhalb des Reglers erkennbar; für `D` und `E` Text ins Feld Bemerkungen eintragen.
 
 
 ---
 
-### Bemerkungen, AGs: Übernehmen von Vorschlägen
+### Übernehmen von Vorschlägen zu Bemerkungen und AGs
 
 ❗ Der Klassenlehrer bekommt angezeigt, welche Bemerkungen die Klassenkollegen vorschlagen; diese müssen übernommen werden, damit sie auf dem Zeugnis erscheinen
 
@@ -391,6 +403,7 @@ Folgendes ab Sommer 2027:
 
   * Klick auf *Eintrag hinzufügen...*
   * dann über „alle Vorschläge hinzufügen“ oder + übernehmen
+  💡 Namen schnell ergänzen: Platzhalter `/vorname` eintippen bzw. über Symbol `</>` für Einsetzen des Vornamens verwenden.
 
 ---
 
