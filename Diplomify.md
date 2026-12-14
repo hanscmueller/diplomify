@@ -7,7 +7,7 @@
 <!-- font-size: 120% -->
 **–– Testphase ––**
 <br><br>
-Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
 <!-- font-size: 120% -->
@@ -21,44 +21,53 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 <!-- /center -->
 
 ---
+Schnell-Orientierung:
+| Farbe | Gruppe |
+| :--- | :---: |
+| ⚪ | alle |
+| 🔵 | nur Klassenlehrer |
+| 🟠 | nur Fachlehrer |
+| 🟣 | besondere Personen |
+
+---
 
 <!-- unnumbered -->
 # Inhaltsverzeichnis
 <!-- toc: github -->
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-- [Testphase](#testphase)
+- [⚪ Testphase](#-testphase)
   - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
-  - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
-  - [1.2 allgemeine Hinweise](#allgemeine-hinweise)
-- [2. erster Überblick](#erster-Überblick)
-- [3. FAQ](#faq)
+  - [1.1 ⚪ Bekannte Fehler, unvollständige Umsetzungen](#-bekannte-fehler-unvollständige-umsetzungen)
+  - [1.2 ⚪ allgemeine Hinweise](#-allgemeine-hinweise)
+- [2. ⚪ erster Überblick](#-erster-Überblick)
+- [3. ⚪ FAQ](#-faq)
 - [4. Eintragungsphase](#eintragungsphase)
-  - [4.1 Vorbereitung [Klassenlehrer]](#vorbereitung-klassenlehrer)
-  - [4.2 Noteneingabe [Fachlehrer]](#noteneingabe-fachlehrer)
+  - [4.1 🔵 Vorbereitung [Klassenlehrer]](#-vorbereitung-klassenlehrer)
+  - [4.2 🟠 Noteneingabe [Fachlehrer]](#-noteneingabe-fachlehrer)
     - [4.2.1 Notensprünge](#notensprünge)
-  - [4.3 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#wahlunterricht--sprachfeststellungsprüfung-nn-dja)
-  - [4.4 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#epochale-fächer-nur-2-halbjahr-klassenlehrer)
-  - [4.5 Eintragen der Fehltage [Klassenlehrer]](#eintragen-der-fehltage-klassenlehrer)
-  - [4.6 Versetzungswarnungen [Klassenlehrer]](#versetzungswarnungen-klassenlehrer)
-  - [4.7 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#bemerkungen-ags-und-avsv-einträge-fachlehrer)
+  - [4.3 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
+  - [4.4 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
+  - [4.5 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
+  - [4.6 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
+  - [4.7 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
     - [4.7.1 Eintragen von AV/SV](#eintragen-von-avsv)
     - [4.7.2 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
-  - [4.8 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]](#bemerkungen-ags-und-endgültige-einträge-zum-avsv-klassenlehrer)
+  - [4.8 🔵 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]](#-bemerkungen-ags-und-endgültige-einträge-zum-avsv-klassenlehrer)
     - [4.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
     - [4.8.2 Bemerkungen, AGs: Übernehmen von Vorschlägen](#bemerkungen-ags-Übernehmen-von-vorschlägen)
-  - [4.9 DAZ-Schüler [Klassenlehrer]](#daz-schüler-klassenlehrer)
-  - [4.10 Abgangszeugnisse [Klassenlehrer]](#abgangszeugnisse-klassenlehrer)
-  - [4.11 Abschlusskontrolle [Klassenlehrer]](#abschlusskontrolle-klassenlehrer)
-- [5. Zeugniskonferenz [Klassenlehrer]](#zeugniskonferenz-klassenlehrer)
-- [6. Abschluss [Klassenlehrer]](#abschluss-klassenlehrer)
-- [7. praktische Links](#praktische-links)
+  - [4.9 🔵 DAZ-Schüler [Klassenlehrer]](#-daz-schüler-klassenlehrer)
+  - [4.10 🔵 Abgangszeugnisse [Klassenlehrer]](#-abgangszeugnisse-klassenlehrer)
+  - [4.11 🔵 Abschlusskontrolle [Klassenlehrer]](#-abschlusskontrolle-klassenlehrer)
+- [5. 🔵 Zeugniskonferenz [Klassenlehrer]](#-zeugniskonferenz-klassenlehrer)
+- [6. 🔵 Abschluss [Klassenlehrer]](#-abschluss-klassenlehrer)
+- [7. ⚪ praktische Links](#-praktische-links)
 <!-- /toc -->
 
 ---
 
 <!-- unnumbered -->
 <!-- center -->
-# Testphase
+# ⚪ Testphase
 <!-- unnumbered -->
 ## ❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗
 <!-- /center -->
@@ -81,16 +90,16 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 ---
 
-## Bekannte Fehler, unvollständige Umsetzungen
+## ⚪ Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->11.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->14.12.2026<!-- /date --><br><br>
 
 * Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
 
 
 ---
 
-## allgemeine Hinweise
+## ⚪ allgemeine Hinweise
 
 * Diplomify fühlt sich anders an als KLV, das fasst du die Diplomity-Dokumentation so zusammen:
 
@@ -126,7 +135,7 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 ---
 
-# erster Überblick
+# ⚪ erster Überblick
 
 <!-- width: 45% -->
 ![](Abbildungen/Menü.png)
@@ -140,7 +149,7 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 ---
 
-# FAQ
+# ⚪ FAQ
 
 <!-- width: 75% -->
 ![](Abbildungen/Hilfe.png)
@@ -158,7 +167,7 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 ---
 # Eintragungsphase
 
-## Vorbereitung [Klassenlehrer]
+## 🔵 Vorbereitung [Klassenlehrer]
 
 1. Setzen der Zeugnisvorlage *[leider nicht automatisiert möglich]*
   `Klassenübersicht > Klasse auswählen > Reiter "Zeugnisse"`
@@ -210,7 +219,7 @@ Version <!-- date -->11.12.2026<!-- /date --><br><br><br>
 
 ---
 
-## Noteneingabe [Fachlehrer]
+## 🟠 Noteneingabe [Fachlehrer]
 
 `Mein Unterricht > bewerten`
 
@@ -261,7 +270,7 @@ Folgendes ab Sommer 2027:
 ---
 
 
-## Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]
+## 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]
 
 * **Wahlunterricht:** momentan nicht angeboten, also nichts einzutragen<br><br>
 
@@ -274,7 +283,7 @@ Folgendes ab Sommer 2027:
 ---
 
 
-## Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]
+## 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]
 
 `Bewerten > Klasse > Zahnrad unter jeder Notenspalte`
   * Punkt 4: „Noten aus vorherigem HJ übertragen“
@@ -283,7 +292,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## Eintragen der Fehltage [Klassenlehrer]
+## 🔵 Eintragen der Fehltage [Klassenlehrer]
 
 * keine Eingabe notwendig, kurz vor Zeugniserstellung Import aus WebUntis
 * ❗ keine eigenen Eintragungen vornehmen, der Import überschreibt diese.
@@ -291,7 +300,7 @@ Folgendes ab Sommer 2027:
 ---
 
 
-## Versetzungswarnungen [Klassenlehrer]
+## 🔵 Versetzungswarnungen [Klassenlehrer]
 
 ❗ im Normalfall (keine Warnung, normale Versetzung) **keinen** Eintrag vornehmen, sonst erscheint eine Fehlermeldung auf dem Zeugnis.
 * ansonsten:
@@ -330,7 +339,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
+## 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]
 
 ❗ Wichtig: Alles hier Eingetragene muss vom Klassenlehrer übernommen werden; er bekommt angezeigt, was die Fachlehrer aufs Zeugnis haben wollen
 <br>
@@ -351,7 +360,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]
+## 🔵 Bemerkungen, AGs und endgültige Einträge zum AV/SV [Klassenlehrer]
 
 ### Prüfen und Eintragen AV/SV
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
@@ -377,7 +386,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## DAZ-Schüler [Klassenlehrer]
+## 🔵 DAZ-Schüler [Klassenlehrer]
 
 `Klassenübersicht > Reiter "Av/Sv | Bemerkungen"`
 
@@ -386,7 +395,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## Abgangszeugnisse [Klassenlehrer]
+## 🔵 Abgangszeugnisse [Klassenlehrer]
 
 * *todo*
 * [noch nicht umgesetzt] Der Gleichstellungsvermerk erscheint in Jahrgang 10 automatisch unter Bemerkungen. Das erreichte Sprachniveau lässt sich nach Absprache mit KBL per Doppelklick einfügen und anpassen.
@@ -395,7 +404,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-## Abschlusskontrolle [Klassenlehrer]
+## 🔵 Abschlusskontrolle [Klassenlehrer]
 
 * Notenübersicht inkl. Sprünge, Noten 5 und 6 sowie AV/SV (ähnlich wie zuvor analoge Liste aus KLV): `Klassenübersicht > Schüler > Button "Zusammenfassung" (unter der Liste) > "Konferenzübersicht drucken"`
 * **Fehltage** fehlen leider in dieser Zusammenstellung, hierfür `Fehltage` drucken
@@ -419,7 +428,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-# Zeugniskonferenz [Klassenlehrer]
+# 🔵 Zeugniskonferenz [Klassenlehrer]
 
 `Klassenübersicht > Klasse auswählen > Zeugniskonferenz starten > (oben rechts)`<br>
   * ❗ gute Idee: Simulation einer Testkonferenz 
@@ -439,7 +448,7 @@ Folgendes ab Sommer 2027:
 
 ---
 
-# Abschluss [Klassenlehrer]
+# 🔵 Abschluss [Klassenlehrer]
 
 * alle nach der Konferenz erfolgten Änderungen werden im Programm markiert und somit dokumentiert
 * **Checkliste:** Druckbereitschaft geben
@@ -447,7 +456,7 @@ Folgendes ab Sommer 2027:
 ---
 
 
-# praktische Links
+# ⚪ praktische Links
 
 [Umstieg von KLV: So arbeiten Sie in Diplomify](https://docs.diplomify.de/s/academy/doc/umstieg-von-klv-so-arbeiten-sie-in-diplomify-USYvoNaYqr)
 
