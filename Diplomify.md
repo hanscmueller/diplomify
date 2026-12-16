@@ -1,11 +1,9 @@
 <!-- base-font-size: 80% -->
 <!-- numbering -->
+<!-- unnumbered -->
 <!-- center -->
-<!-- font-size: 140% -->
-**Noteneintragung in Diplomify**
-<!-- /font-size -->
-<!-- font-size: 120% -->
-<br><br>
+# Noteneintragung in Diplomify
+<br>
 Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
@@ -36,38 +34,40 @@ Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 <!-- unnumbered -->
 # Inhaltsverzeichnis
 <!-- toc: github -->
+- [Noteneintragung in Diplomify](#noteneintragung-in-diplomify)
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
-  - [1.2 allgemeine Hinweise](#allgemeine-hinweise)
-- [2. ⚪ erster Überblick](#-erster-Überblick)
-- [3. ⚪ FAQ](#-faq)
-- [4. Eintragungsphase](#eintragungsphase)
-  - [4.1 🔵 Vorbereitung [Klassenlehrer]](#-vorbereitung-klassenlehrer)
-  - [4.2 🟠 Noteneingabe [Fachlehrer]](#-noteneingabe-fachlehrer)
-    - [4.2.1 falsche / fehlende Schüler in Lerngruppen](#falsche--fehlende-schüler-in-lerngruppen)
-    - [4.2.2 💡 AGs / Studienstunden als erledigt markieren](#-ags--studienstunden-als-erledigt-markieren)
-    - [4.2.3 Notensprünge](#notensprünge)
-  - [4.3 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
-    - [4.3.1 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
-    - [4.3.2 Bemerkungen](#bemerkungen)
-    - [4.3.3 Eintragen von AV/SV](#eintragen-von-avsv)
-  - [4.4 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
-  - [4.5 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
-  - [4.6 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
-  - [4.7 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
-  - [4.8 🔵 endgültige Einträge zum AV/SV sowie Bemerkungen und AGs [Klassenlehrer]](#-endgültige-einträge-zum-avsv-sowie-bemerkungen-und-ags-klassenlehrer)
-    - [4.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
-    - [4.8.2 Übernehmen von Vorschlägen zu Bemerkungen und AGs](#Übernehmen-von-vorschlägen-zu-bemerkungen-und-ags)
-  - [4.9 🔵 DAZ-Schüler [Klassenlehrer]](#-daz-schüler-klassenlehrer)
-  - [4.10 🔵 Abgangszeugnisse [Klassenlehrer]](#-abgangszeugnisse-klassenlehrer)
-  - [4.11 🔵 Abschlusskontrolle [Klassenlehrer]](#-abschlusskontrolle-klassenlehrer)
-- [5. 🔵 Zeugniskonferenz [Klassenlehrer]](#-zeugniskonferenz-klassenlehrer)
-- [6. 🔵 Abschluss [Klassenlehrer]](#-abschluss-klassenlehrer)
-- [7. ⚪ praktische Links](#-praktische-links)
+  - [Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
+  - [allgemeine Hinweise](#allgemeine-hinweise)
+- [1. ⚪ erster Überblick](#-erster-Überblick)
+- [2. ⚪ FAQ](#-faq)
+- [3. Eintragungsphase](#eintragungsphase)
+  - [3.1 🔵 Vorbereitung [Klassenlehrer]](#-vorbereitung-klassenlehrer)
+  - [3.2 🟠 Noteneingabe [Fachlehrer]](#-noteneingabe-fachlehrer)
+    - [3.2.1 falsche / fehlende Schüler in Lerngruppen](#falsche--fehlende-schüler-in-lerngruppen)
+    - [3.2.2 💡 AGs / Studienstunden als erledigt markieren](#-ags--studienstunden-als-erledigt-markieren)
+    - [3.2.3 Notensprünge](#notensprünge)
+  - [3.3 🟠 Bemerkungen, AGs und AV/SV-Einträge [Fachlehrer]](#-bemerkungen-ags-und-avsv-einträge-fachlehrer)
+    - [3.3.1 Eintragen von AGs und Studienstunden](#eintragen-von-ags-und-studienstunden)
+    - [3.3.2 Bemerkungen](#bemerkungen)
+    - [3.3.3 Eintragen von AV/SV](#eintragen-von-avsv)
+  - [3.4 🟣 Wahlunterricht / Sprachfeststellungsprüfung [NN, DJA]](#-wahlunterricht--sprachfeststellungsprüfung-nn-dja)
+  - [3.5 🔵 Epochale Fächer (nur 2. Halbjahr) [Klassenlehrer]](#-epochale-fächer-nur-2-halbjahr-klassenlehrer)
+  - [3.6 🔵 Eintragen der Fehltage [Klassenlehrer]](#-eintragen-der-fehltage-klassenlehrer)
+  - [3.7 🔵 Versetzungswarnungen [Klassenlehrer]](#-versetzungswarnungen-klassenlehrer)
+  - [3.8 🔵 endgültige Einträge zum AV/SV sowie Bemerkungen und AGs [Klassenlehrer]](#-endgültige-einträge-zum-avsv-sowie-bemerkungen-und-ags-klassenlehrer)
+    - [3.8.1 Prüfen und Eintragen AV/SV](#prüfen-und-eintragen-avsv)
+    - [3.8.2 Übernehmen von Vorschlägen zu Bemerkungen und AGs](#Übernehmen-von-vorschlägen-zu-bemerkungen-und-ags)
+  - [3.9 🔵 DAZ-Schüler [Klassenlehrer]](#-daz-schüler-klassenlehrer)
+  - [3.10 🔵 Abgangszeugnisse [Klassenlehrer]](#-abgangszeugnisse-klassenlehrer)
+  - [3.11 🔵 Abschlusskontrolle [Klassenlehrer]](#-abschlusskontrolle-klassenlehrer)
+- [4. 🔵 Zeugniskonferenz [Klassenlehrer]](#-zeugniskonferenz-klassenlehrer)
+- [5. 🔵 Abschluss [Klassenlehrer]](#-abschluss-klassenlehrer)
+- [6. ⚪ praktische Links](#-praktische-links)
 <!-- /toc -->
 
 ---
 
+<!-- unnumbered -->
 ## Bekannte Fehler, unvollständige Umsetzungen
 
 ❗ Stand: <!-- date -->16.12.2026<!-- /date --><br><br>
@@ -76,7 +76,7 @@ Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 
 
 ---
-
+<!-- unnumbered -->
 ## allgemeine Hinweise
 
 * Diplomify fühlt sich anders an als KLV, das fasst du die Diplomity-Dokumentation so zusammen:
