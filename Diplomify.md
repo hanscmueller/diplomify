@@ -5,9 +5,8 @@
 **Noteneintragung in Diplomify**
 <!-- /font-size -->
 <!-- font-size: 120% -->
-**–– Testphase ––**
 <br><br>
-Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
 <!-- font-size: 120% -->
@@ -38,8 +37,6 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 # Inhaltsverzeichnis
 <!-- toc: github -->
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-- [⚪ Testphase](#-testphase)
-  - [❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗](#-willkommen-zur-vorweihnachts-testphase--bitte-folgendes-beachten-)
   - [1.1 Bekannte Fehler, unvollständige Umsetzungen](#bekannte-fehler-unvollständige-umsetzungen)
   - [1.2 allgemeine Hinweise](#allgemeine-hinweise)
 - [2. ⚪ erster Überblick](#-erster-Überblick)
@@ -71,34 +68,9 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 
 ---
 
-<!-- unnumbered -->
-<!-- center -->
-# ⚪ Testphase
-<!-- unnumbered -->
-## ❗ Willkommen zur Vorweihnachts-Testphase – bitte Folgendes beachten ❗
-<!-- /center -->
-
-❗  Gerne alles ausprobieren und durchklicken
-* Folgt der folgenden Anleitung (Klassenlehrer / Fachlehrer).
-* Erkundet die Bereiche des Programms.
-* Tragt endgültige, aber auch beliebige Noten, Bemerkungen und AV/SV ein.
-* Gebt Rückmeldungen, was ihr im Programm nicht findet, wo die Anleitung unklar oder fehlend ist etc.
-* Das hilft mir und dem Kollegium später sicher sehr!
-
----
-
-**💡 Aufräumen von Testeinträgen / gut zu wissen für die Testphase:**
-* alles Eingetragene bleibt bestehen
-* Testnoten einer Lerngruppe wieder löschen: Zahnrad in Bewertungsübersicht: `Alle Noten ändern`, folgendes Feld leer lassen, speichern.
-* Testvorschläge AV/SV löschen: Haken bei `Untätig der Klassenleitung zustimmen.` wieder setzen.
-* Kontrolle: Wenn alles gelöscht ist, sollte die Kachel in `Mein Unterricht` wieder im Ursprungszustand sein.
-* testweise gemachte Notenwarnungen (diese verwenden wie später für Aprilwarnungen) sollten händisch entfernt werden.
-
----
-
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->14.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->16.12.2026<!-- /date --><br><br>
 
 * Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
 
@@ -250,6 +222,7 @@ Version <!-- date -->14.12.2026<!-- /date --><br><br><br>
 * Noteneintrag → Feld **(1)**
 * ❗ **auf keinen Fall Anhängsel `+` oder `-` eintragen**
 > „Was im Notenfeld steht, landet auch auf dem Zeugnis.“
+  * `n.b.` ist möglich
 * 💡 Taste `Tab` für schnellen Wechsel zum nächsten Schüler
 * 💡 automatisches Speichern
 <br>
