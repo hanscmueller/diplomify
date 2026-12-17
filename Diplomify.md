@@ -72,7 +72,7 @@ Version <!-- date -->17.12.2026<!-- /date --><br><br><br>
 
 ❗ Stand: <!-- date -->17.12.2026<!-- /date --><br><br>
 
-* Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese können selbständig einfach gelöscht werden, siehe dazu Abschnitt „falsche / fehlende Schüler in Lerngruppen“.
+* Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → entsprechende Schüler können selbständig gelöscht werden, siehe dazu Abschnitt „falsche / fehlende Schüler in Lerngruppen“.
 
 
 ---
@@ -263,6 +263,7 @@ Version <!-- date -->17.12.2026<!-- /date --><br><br><br>
 * Im Lehrerzimmer der HS und AS liegen dafür Ordner mit den Vornoten aus.
 <!-- width: 10% -->
   ![](Abbildungen/Notensprung.png)
+
 Folgendes ab Sommer 2027:
 * in Abb. oben von links nach rechts: Symbol für Eingabe einer anderen als der aktuellen Fachlehrkraft; aktuelle Note, schlechter als 4; Vornote in Klammern; Indikator für Notwendigkeit einer Begründung des Notensprungs
 * negativer Notensprung erkennbar an rot dargestellter Vornote
