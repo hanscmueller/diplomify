@@ -4,7 +4,7 @@
 <!-- center -->
 # Noteneintragung in Diplomify
 <br>
-Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
+Version <!-- date -->17.12.2026<!-- /date --><br><br><br>
 
 <!-- center -->
 <!-- font-size: 120% -->
@@ -70,9 +70,9 @@ Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 <!-- unnumbered -->
 ## Bekannte Fehler, unvollständige Umsetzungen
 
-❗ Stand: <!-- date -->16.12.2026<!-- /date --><br><br>
+❗ Stand: <!-- date -->17.12.2026<!-- /date --><br><br>
 
-* Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese bitte MLL zur Löschung melden.
+* Möglicherweise gibt es Fächer mit „unsinnigen“ Schülern in der Klassenübersicht durch temporäre Zuordnungen in WebUntis, die leider ungefiltert übernommen werden → diese können selbständig einfach gelöscht werden, siehe dazu Abschnitt „falsche / fehlende Schüler in Lerngruppen“.
 
 
 ---
@@ -259,7 +259,8 @@ Version <!-- date -->16.12.2026<!-- /date --><br><br><br>
 
 `Mein Unterricht > bewerten > Begründung für Notensprung`
 
-❗  müssen wegen der Umstellung auf Diplomify **einmalig** für dieses Halbjahr händisch geprüft werden *[leider nicht anders umsetzbar...]*
+* Notensprünge müssen leider von den **Fachlehrern** wegen der Umstellung auf Diplomify **einmalig** für dieses Halbjahr händisch geprüft werden.
+* Im Lehrerzimmer der HS und AS liegen dafür Ordner mit den Vornoten aus.
 <!-- width: 10% -->
   ![](Abbildungen/Notensprung.png)
 Folgendes ab Sommer 2027:
